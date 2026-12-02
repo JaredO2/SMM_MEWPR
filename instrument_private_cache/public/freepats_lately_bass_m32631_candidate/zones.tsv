@@ -1,0 +1,12 @@
+min_midi	max_midi	root_midi	wav	release_ms	loop_start	loop_end
+21	26	24	samples/samples/C1.wav	200	-	-
+27	32	30	samples/samples/F#1.wav	200	-	-
+33	38	36	samples/samples/C2.wav	200	-	-
+39	44	42	samples/samples/F#2.wav	200	-	-
+45	50	48	samples/samples/C3.wav	200	-	-
+51	56	54	samples/samples/F#3.wav	200	-	-
+57	62	60	samples/samples/C4.wav	200	-	-
+63	68	66	samples/samples/F#4.wav	200	-	-
+69	74	72	samples/samples/C5.wav	200	-	-
+75	80	78	samples/samples/F#5.wav	200	-	-
+81	103	84	samples/samples/C6.wav	200	-	-

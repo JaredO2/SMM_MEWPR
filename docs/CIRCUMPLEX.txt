@@ -1,0 +1,55 @@
+A4 — INDIVIDUAL SOURCE EMOTION VISUALIZATION
+
+1. Use the existing guarded MER environment (no extra Python packages).
+   From the project root, in WSL:
+     python scripts/application.py visualize OUTPUT --source SWAP_RUN
+   To select a subset, place instrument IDs after the run path. Repeat --source
+   to explicitly combine nonoverlapping instruments from different completed
+   swap runs for the same composition and locked selection/performance.
+   Example (accepted Projectile pilot):
+     python scripts/application.py visualize OUTPUT \
+       --source outputs/projectile_coverage_fix/swaps_a32 handpan marimba_t3 vibes_soft lately_bass \
+       --source outputs/projectile_coverage_fix/piano_release_500 meta_piano
+   Do not overwrite the original 90 ms pilot with the approved 500 ms result.
+
+2. The output directory must be new and outside the original run directories.
+   Each completed instrument receives six SVGs (full/matched x two separate
+   classifiers plus combined). --no-combined exports only the separate plots.
+   The visualization.json manifest records actual coordinates, durations, deltas,
+   model, selection and performance fingerprints, result/run/summary hashes and
+   individual SVG hashes. Missing, interrupted, failed or rejected results are
+   recorded as exclusions; no placeholder scores or fabricated plots. Duplicate
+   instrument IDs and mismatched reference/model/selection fingerprints fail.
+   This is a read-only result identity and score validation, not a full audio
+   artifact audit. Copied historical run directories can be used without access
+   to their original absolute audio/model paths. Score means are not recomputed.
+
+3. Valence is horizontal; arousal vertical. Open circle marks original and solid
+   endpoint marks transformed. Direction arrows use original-to-transformed
+   coordinates (not zero-centered delta). Model scores remain independent;
+   combined plot overlays both arrows rather than averaging. Exact displayed
+   values and deltas are rounded to five decimals; JSON retains source precision.
+   Nominal normalized axes are [-1,+1] on both axes with equal scale. A shared
+   symmetric bound expands in half-unit increments if any selected point falls
+   outside nominal axes. The unit circle is a circumplex reference, not a clip
+   boundary. All plots within an export share the same bounds. A tiny or zero
+   displacement may cause points to overlap; numeric values remain visible.
+
+4. Piano now defaults to approved 500 ms damper release in the registry's
+   application workflow (screen, render-native, swap). 90 and 250 ms remain
+   explicit options; --piano-natural remains selectable. Raw sample bank release
+   values are unchanged; render-local overrides are recorded in plans. The
+   -55 dBFS terminal cutoff and source protection are unchanged. Legacy
+   standalone low-level tools need not adopt the application default.
+   The decay audit now probes the default piano release. Earlier 90 ms audit
+   reports remain historical. Changing these implementation files invalidates
+   old swap run identities for execution; keep old runs and visualize directly.
+   For new replacements or retries under the new code use a new output folder.
+   No renderer rebuild is required.
+
+5. Validation: run test_circumplex.py, test_instrument_registry.py and
+   test_swap_workflow.py using the existing WSL environment. Set M321_RENDERER
+   to the existing renderer and TMPDIR to the project outputs directory for
+   native tests. This milestone exports SVG (vector) diagrams; final packaged
+   audio, score-bearing filenames, concise output views and automatic generation
+   during batch runs are A5/A6 work.

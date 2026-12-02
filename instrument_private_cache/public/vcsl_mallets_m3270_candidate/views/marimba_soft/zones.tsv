@@ -1,0 +1,11 @@
+min_midi	max_midi	root_midi	wav	release_ms	loop_start	loop_end
+41	44	41	samples/b7ebf44fd1bc50091d892311.wav	200	-	-
+45	51	48	samples/b79de998e6cb99fc0f6adae8.wav	200	-	-
+52	57	55	samples/5e1a4bbac0ed47df5d87ae3a.wav	200	-	-
+58	62	59	samples/20e820b5786e2bd1ecea14b5.wav	200	-	-
+63	68	65	samples/54e53be13ad54ff34ebf8d38.wav	200	-	-
+69	75	72	samples/4306134be6484d8d096a7135.wav	200	-	-
+76	81	79	samples/f5834dbf9d4182f0519e3e02.wav	200	-	-
+82	86	83	samples/c438a0ddf650052fccdc8fb0.wav	200	-	-
+87	92	89	samples/03d30ac797094ea24e2cc1ee.wav	200	-	-
+93	97	96	samples/b803fd12fcceb26b35c37d7e.wav	200	-	-

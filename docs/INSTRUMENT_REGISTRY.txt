@@ -1,0 +1,110 @@
+INSTRUMENT REGISTRY AND COMPATIBILITY
+
+Application commands (WSL)
+--------------------------
+All commands run from the project root using the installed MER interpreter.
+Recognition uses the separate recognizer environment selected by recognize.sh.
+
+  python scripts/application.py instruments outputs/instrument_inventory.json
+  python scripts/application.py recognize path/to/selection.json outputs/recognition
+  python scripts/application.py screen outputs/recognition/performance.json outputs/compatibility.json
+  python scripts/application.py render-native outputs/recognition/performance.json meta_piano path/to/m321a_render.exe outputs/native_piano
+
+Use new output paths. The native rendering command requires the integrated
+renderer whose --renderer-version is i332b2b-headroom-progress-v1.
+It is a diagnostic native render, not a completed instrument replacement.
+
+Registry
+--------
+config/instrument_registry.json lists sampled programs, their native views,
+asset and manifest fingerprints, provenance, pitch coverage, instrument family,
+optional treatments, and historical mapping settings. Source paths are relative
+to the project root. The 11 existing DDSP presets are listed separately; their
+pitch-conditioning modes are not eligible for strict pitch-preserving native
+replacement. Existing DDSP functionality is unchanged.
+
+An inventory status of ready means all native views and referenced sample files
+were validated. It does not mean that a particular performance is compatible or
+that musical quality has been accepted. The report lists blocked views and the
+first error in each view. Restore missing assets from their authorized original
+banks or a verified local archive. Do not substitute arbitrary samples or edit
+fingerprints to bypass checks. Private Pianobook assets remain local only.
+
+The Lately Bass provenance in the supplied source export is invalid JSON. A
+valid local bank and provenance are required. Its unpinned local provenance
+requires explicit opt-in. Synth Bass Lead is also opt-in (loop probe); the Meta
+steel guitar low-D extension and bowed vibraphone remain optional treatments.
+
+Performance screening
+---------------------
+The selected source must have an A2.4 selection manifest with confirmed isolation.
+The recognition command checks source fingerprints, invokes recognition once,
+and refuses degraded MuScriptor streams. The performance contract preserves MIDI
+pitch, musical onset, note-off and source-derived per-event RMS. Screening checks
+exact MIDI coverage (including gaps), overlap, sample duration at the mapped
+pitch, loops, native format, release policy, and sample/provenance hashes. It
+reports peak musical polyphony without introducing an arbitrary polyphony cap.
+Native one-shot samples that cannot cover a musical event are rejected rather
+than shortened or looped without authorization. Natural release can extend the
+generated render clock without altering the original performance or stems.
+This is a technical compatibility test, not a perceptual acceptance test.
+
+The existing decay_policy.json is authoritative. The native-pass planner uses
+its auto mode. Looped banks retain legacy playback; natural decay is used for
+approved unlooped hammer, plucked-string and metal percussion families.
+
+Multipass rendering
+-------------------
+Mallet layers reuse the existing RMS-to-velocity mapping and crossfade functions.
+The original soft/hard/bowed mix gain metadata is retained, but is not applied
+as an extra gain on top of source-guided correction. Handpan and steelpan take
+selection reuse the pinned source SFZ parsers and deterministic take selectors;
+these require the original SFZ and source audio to be present. Steelpan has no
+measured velocity in the default recognized performance. Use explicit event
+velocities or --steelpan-rms-proxy to opt into the mallet-derived RMS proxy.
+This proxy is not a measured velocity or a validated historical steelpan setting.
+The native renderer restores each pass's headroom gain before summing, then
+reports aggregate headroom. Original performance JSON is not rewritten.
+
+Handpan pitch extension
+-----------------------
+The handpan registry maps the nearest recorded pitch to each requested MIDI
+key within max_sample_shift (default 5 semitones; allowed 0 through 12).
+Exact keys retain their recorded samples; equal-distance ties use the lower
+recorded key. The default extends the nine recorded keys to MIDI 52–79.
+A zero limit restores the original scale-only coverage. The inventory reports
+recorded_midi, supported_midi and pitch_map. Screening still requires every
+note to be playable and the sample to cover the full musical note duration.
+The deterministic take selector uses the recorded key. Native playback uses
+the unchanged requested MIDI pitch and the recorded sample root. Shifted
+passes use render-local zone maps and verified copies of the required samples;
+original maps, audio, event times and accompaniment remain unchanged.
+The report records the source key and signed shift per event. Shifted handpan
+renders require acoustic qualification before inclusion in research results.
+
+Fixed SFZ programs
+------------------
+Historical fixed native maps (including marimba T2/T3 and quiet organ pedal)
+were staged under research output paths that are absent from the source export.
+A new stage-bank command can create fixed maps using the pinned SFZ edition and
+existing region-selection policy. It copies PCM files without re-encoding them.
+The original historical sample audit hashes are not supplied; staging records
+fresh fingerprints and does not establish equivalence to earlier experiments.
+Freshly staged programs require --include-optional on screen/render until local
+qualification. Existing destinations are not overwritten. If both pinned SFZ
+editions are installed, choose the intended edition using --source.
+
+  python scripts/application.py stage-bank marimba_t3
+  python scripts/application.py stage-bank pipe_organ_quiet_pedal
+
+Other fixed programs are listed in the registry. Native stage uses historical
+600 ms release and explicit no-loop policy. This is not full SFZ playback.
+
+Scope
+-----
+A2.5 covers registry, recognition entry point, compatibility and diagnostic
+native rendering. Source-guided final gain matching (including the +24 dB guard),
+confirmed terminal song-fade correction, native-rate reintegration, and candidate
+MER are handled in A3. The existing correction function assumes equal lengths;
+A3 must handle the extended generated clock without altering the source timeline.
+No non-selected stem processing or normalization is introduced by this update.

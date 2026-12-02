@@ -1,0 +1,35 @@
+{
+  "articulation_group": "group_0",
+  "conversion": "Lossless WAV copy; exact pitch zone/root, no loops, no pitch remapping",
+  "disclaimer": "DecentSampler UI, filter, glide, and effects not implemented by zone table",
+  "instrument_id": "pianobook_rare_hurdy_gurdy",
+  "license_name": "Pianobook EULA",
+  "license_url": "https://www.pianobook.co.uk/terms-conditions/",
+  "licensed_asset": "external-user-supplied",
+  "mapped_pitch_count": 36,
+  "native_stage_status": "CANDIDATE_ONLY_NOT_RENDER_ACCEPTED",
+  "pitch_max_midi": 70,
+  "pitch_min_midi": 35,
+  "preset_id": "pianobook-local-group_0",
+  "redistributable_assets": false,
+  "release_ms_policy": "explicit_cli_arg_provisional",
+  "sample_count": 1,
+  "samples": [
+    {
+      "bank_wav_sha256": "9ceb81703219b175dcd6efc5ce1b1e0d206fe99c6e95892c8c88e4f18ada9ddf",
+      "midi": 62,
+      "original_zip_member": "Hurdy Gurdy/Samples/HG.wav",
+      "sample_relative_path": "samples/HG.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 264600,
+        "rate": 44100,
+        "width_bytes": 3
+      }
+    }
+  ],
+  "schema": "music.sample-bank/1",
+  "source_bank_archive_local_only": "instrument_incoming/Hurdy Gurdy(2).zip",
+  "source_bank_archive_sha256": "a8d42a87a1aa855d45955efd09f1781b7df7e809031ca17839772b7c0b362a1d",
+  "zones_sha256": "8e82287972e3f34c09c48950ac96d4eac1c349554d7c855a78072be5b015ca43"
+}

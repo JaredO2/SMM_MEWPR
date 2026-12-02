@@ -1,0 +1,98 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "vcsl_marimba_mid_t3_v1",
+  "preset_id": "fixed-marimba_t3",
+  "zones_sha256": "0b68e5a7c5002fd9f8f3c38414963f4911520b58dd3fed8dba3b8cddc58835b8",
+  "samples": [
+    {
+      "sample_relative_path": "samples/484de6300831ebb2_Marimba_hit_Outrigger_F1_med_01.wav",
+      "bank_wav_sha256": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/fd9c329513ed9d54_Marimba_hit_Outrigger_C2_med_01.wav",
+      "bank_wav_sha256": "fd9c329513ed9d54c36174bbe45add471a80ffad411c686428bbf0bbc0121438",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/e9c2d33b9f50f068_Marimba_hit_Outrigger_G2_med_01.wav",
+      "bank_wav_sha256": "e9c2d33b9f50f0689b349dc9aee20a5b621961cf8294abb5ac4ba5a4674bd7c2",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/4d0ffc47858d0c45_Marimba_hit_Outrigger_B2_med_01.wav",
+      "bank_wav_sha256": "4d0ffc47858d0c4545191eef3240d470c40df1c090841c0fb2ae2f47900794ee",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/a493b31ac2e588ed_Marimba_hit_Outrigger_F3_med_01.wav",
+      "bank_wav_sha256": "a493b31ac2e588ed961c522a66b790acc584b59a08918bd7193d6e6fa8df4756",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/3e88c006eef05e8f_Marimba_hit_Outrigger_C4_med_01.wav",
+      "bank_wav_sha256": "3e88c006eef05e8f7891f8f6027042006199a4ec3b53a0ad7308f9782a52d4df",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/278e738d8214cdc1_Marimba_hit_Outrigger_G4_med_01.wav",
+      "bank_wav_sha256": "278e738d8214cdc192e63c3350b1e464a72c86dc135ddf0c5ce035569be66c71",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/d676b76e3850d853_Marimba_hit_Outrigger_B4_med_01.wav",
+      "bank_wav_sha256": "d676b76e3850d85333c85b1fc77d20f4524ff2e9e6f03551f52c5b22fbe8ab30",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/430da3d4f0a32383_Marimba_hit_Outrigger_F5_med_01.wav",
+      "bank_wav_sha256": "430da3d4f0a323838b7495d9cc5a98bc3829e2f11be11335af526a48ea88b8e6",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav"
+    },
+    {
+      "sample_relative_path": "samples/d93fc6f7b399ac28_Marimba_hit_Outrigger_C6_med_01.wav",
+      "bank_wav_sha256": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav"
+    }
+  ],
+  "source_sfz_sha256": "8d13762fc61641976b09332b72d2c220cab41c21e9ce7e844e20797e1c8a8ea3",
+  "source_sfz": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba.sfz",
+  "source_sample_sha256": {
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_soft_01.wav": "eadaeb8bd491b3161197478119be60771e0e1d8620d4848e39595976f9c9c998",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_soft_01.wav": "5fd3c75ab7eafebc24a693793e2c4404922dfad37d8dd9bf80e8ca483500ed80",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav": "fd9c329513ed9d54c36174bbe45add471a80ffad411c686428bbf0bbc0121438",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav": "bfad3b0e57d04c31e6079aba11fb0a6c5c84627fd4bc46e4e0923663586c460c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_soft_01.wav": "bb41b6fce6b5cf73086480754f83a4b33ae61a7e6f19c7e7ee3b01d0171e7f63",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav": "e9c2d33b9f50f0689b349dc9aee20a5b621961cf8294abb5ac4ba5a4674bd7c2",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_soft_01.wav": "10e4a47853920c93423fd72f224e46bf1bce60319d5e7ae501d1b8431ec7d78a",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav": "4d0ffc47858d0c4545191eef3240d470c40df1c090841c0fb2ae2f47900794ee",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav": "a329138008daae1c03652822d7079c0e1e9941071b8c22195e1985f0c685fdeb",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_soft_01.wav": "6eb7ccf5fa10b1bdaf10f0cc7a50d8c42ef086636a9e88c6527fb3af58e5ee1f",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav": "a493b31ac2e588ed961c522a66b790acc584b59a08918bd7193d6e6fa8df4756",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_soft_01.wav": "4d03d005166e8b366e6a983b7a4a89e0847e1d58a6d34dda35ddf74289cace94",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav": "3e88c006eef05e8f7891f8f6027042006199a4ec3b53a0ad7308f9782a52d4df",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_soft_01.wav": "d3e23f018b091a60d91c3c93b38b605d02a9e26c7cf5830ffb866cfe84130cd0",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav": "278e738d8214cdc192e63c3350b1e464a72c86dc135ddf0c5ce035569be66c71",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_soft_01.wav": "278f5123442162e7946fa68a48ed650e3838b1ddcd3e2173d3ea69f30079c534",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav": "d676b76e3850d85333c85b1fc77d20f4524ff2e9e6f03551f52c5b22fbe8ab30",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav": "d04aed26222822d14435fa61b88cdcce95606a5e94bb5e7167d266875343a39c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_soft_01.wav": "f98ea1bd715aee0091ec8eaf61c9fc3c96440f403e9d32ec33f194fb70d9938c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav": "430da3d4f0a323838b7495d9cc5a98bc3829e2f11be11335af526a48ea88b8e6",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav": "a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_soft_01.wav": "55d5793308bb10feaf3c1e341c0e4e4dbf8ce7fbea805e118b55177389ec3a09",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89"
+  },
+  "max_sample_shift_semitones": 3,
+  "mapping_policy": "marimba",
+  "release_ms": 600,
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "not_performed",
+  "sfz_envelope_equivalent": false
+}

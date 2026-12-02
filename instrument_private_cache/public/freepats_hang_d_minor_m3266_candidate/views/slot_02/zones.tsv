@@ -1,0 +1,10 @@
+min_midi	max_midi	root_midi	wav	release_ms	loop_start	loop_end
+57	57	57	samples/A3_03.wav	8000	-	-
+62	62	62	samples/D4_03.wav	8000	-	-
+64	64	64	samples/E4_03.wav	8000	-	-
+65	65	65	samples/F4_03.wav	8000	-	-
+67	67	67	samples/G4_03.wav	8000	-	-
+69	69	69	samples/A4_03.wav	8000	-	-
+70	70	70	samples/Bb4_03.wav	8000	-	-
+72	72	72	samples/C5_03.wav	8000	-	-
+74	74	74	samples/D5_03.wav	8000	-	-

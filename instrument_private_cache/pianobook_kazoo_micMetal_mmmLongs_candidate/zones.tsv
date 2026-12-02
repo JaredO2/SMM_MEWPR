@@ -1,0 +1,8 @@
+min_midi	max_midi	root_midi	wav	release_ms	loop_start	loop_end
+55	58	57	samples/metal/mmmLongs/mic_A2_57_metal_sustain_rr1.wav	100	-	-
+59	61	59	samples/metal/mmmLongs/mic_B2_59_metal_sustain_rr1.wav	100	-	-
+62	66	64	samples/metal/mmmLongs/mic_E3_64_metal_sustain_rr1.wav	100	-	-
+67	71	71	samples/metal/mmmLongs/mic_B3_71_metal_sustain_rr1.wav	100	-	-
+72	73	72	samples/metal/mmmLongs/mic_C4_72_metal_sustain_rr1.wav	100	-	-
+74	76	74	samples/metal/mmmLongs/mic_D4_74_metal_sustain_rr1.wav	100	-	-
+77	79	77	samples/metal/mmmLongs/mic_F4_77_metal_sustain_rr1.wav	100	-	-

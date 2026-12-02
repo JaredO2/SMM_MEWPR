@@ -1,0 +1,144 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "pipe_organ_quiet",
+  "preset_id": "fixed-pipe_organ_quiet",
+  "zones_sha256": "aef409d6c32dae6f9087e6e3cde5e19ec42bc05fa7641d7727daec4b163031f8",
+  "samples": [
+    {
+      "sample_relative_path": "samples/daad4df8c2cd9444_NT5_Man3Quiet_C1_rr1.wav",
+      "bank_wav_sha256": "daad4df8c2cd9444a6ff04269149ea92dace2326c481cc6a07da67d7a2e5e76d",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/f92037a1ad643c33_NT5_Man3Quiet_D#1_rr1.wav",
+      "bank_wav_sha256": "f92037a1ad643c330b22257484e591a3712532e577ce10d0eb9dda2b45a63d41",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/0a85d53636f262c9_NT5_Man3Quiet_F#1_rr1.wav",
+      "bank_wav_sha256": "0a85d53636f262c91730a808ef2c38ae0a8d2bd9fe1b39795526a77e062de29e",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/f19bf401923e4917_NT5_Man3Quiet_A1_rr1.wav",
+      "bank_wav_sha256": "f19bf401923e49178fd88a0bc3076de35a5ef5af3ca1afb75f721ae9fd6214cc",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/5906348057006cfa_NT5_Man3Quiet_C2_rr1.wav",
+      "bank_wav_sha256": "5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/eb92c50999e9a117_NT5_Man3Quiet_D#2_rr1.wav",
+      "bank_wav_sha256": "eb92c50999e9a117939de73e74b263730b66eadbdb868f67b9bd89681ed8f113",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/3afa6caad64d5ef3_NT5_Man3Quiet_F#2_rr1.wav",
+      "bank_wav_sha256": "3afa6caad64d5ef3c527b8bc4c22b7a0c55bc5dfaa6701c8b2b98c53de5876ae",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/c39ec6c7e26dee6a_NT5_Man3Quiet_A2_rr1.wav",
+      "bank_wav_sha256": "c39ec6c7e26dee6a3661e54a96c4a2a04bce08130864244458a7db1b627b3c93",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/55b246625c8a2fe7_NT5_Man3Quiet_C3_rr1.wav",
+      "bank_wav_sha256": "55b246625c8a2fe71c271d2335ba6cc5f12d3cd48cc691aa047197b7f825084f",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/fa2784dca7e6ef63_NT5_Man3Quiet_D#3_rr1.wav",
+      "bank_wav_sha256": "fa2784dca7e6ef639be46a2d9f129f480755b678c9cce145d257bb59839a77a9",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/7ad4206bebfaffe3_NT5_Man3Quiet_F#3_rr1.wav",
+      "bank_wav_sha256": "7ad4206bebfaffe36d3c506e55670abf4a5bed9c72d52a8eea44fe5a20c62b9a",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/97df359ea6827d9b_NT5_Man3Quiet_A3_rr1.wav",
+      "bank_wav_sha256": "97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/14f3a97253046b88_NT5_Man3Quiet_C4_rr1.wav",
+      "bank_wav_sha256": "14f3a97253046b883e9689d9fb5420b9eb69e7b65564e2396b5098f245b0cd10",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C4_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/f7547dc90d06e132_NT5_Man3Quiet_D#4_rr1.wav",
+      "bank_wav_sha256": "f7547dc90d06e1329420f3e9db4b11d0cb616878357949884dd411ce693fc508",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#4_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/e7e1996aaf564294_NT5_Man3Quiet_F#4_rr1.wav",
+      "bank_wav_sha256": "e7e1996aaf564294f3c0476592b3055fc00e6e6d19348172ea604170a1b07076",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#4_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/9b23b50db700b4b8_NT5_Man3Quiet_A4_rr1.wav",
+      "bank_wav_sha256": "9b23b50db700b4b881ddac02ca8d99922d745c3cd9fcc31022b0fa48a2eec31c",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/16c3916dbf17c878_NT5_Man3Quiet_C5_rr1.wav",
+      "bank_wav_sha256": "16c3916dbf17c878d4430fd4c5fe7b15aeb4fd0c568f651d05149b22e72c8bc8",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C5_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ce6f6f9e7bfde82c_NT5_Man3Quiet_D#5_rr1.wav",
+      "bank_wav_sha256": "ce6f6f9e7bfde82ce2feaa5fc3f76137b917934f54835fb43e2ca4fd62bde9c9",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#5_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/7dc91dd5dfec81db_NT5_Man3Quiet_F#5_rr1.wav",
+      "bank_wav_sha256": "7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#5_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/105b97482af93c91_NT5_Man3Quiet_A5_rr1.wav",
+      "bank_wav_sha256": "105b97482af93c91e29cef8e1816091b0542ffa52997327f47c8097a05fa5a2b",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A5_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/178b87af471722ae_NT5_Man3Quiet_C6_rr1.wav",
+      "bank_wav_sha256": "178b87af471722aec4fbb7c22408e9509727d2dccd7ec927ebdec9b0d5d537ec",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C6_rr1.wav"
+    }
+  ],
+  "source_sfz_sha256": "cb6b5ac831e23c4dc8ba2a4af36207620e093cd77361cccced34710a510c8229",
+  "source_sfz": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ - Quiet.sfz",
+  "source_sample_sha256": {
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C1_rr1.wav": "daad4df8c2cd9444a6ff04269149ea92dace2326c481cc6a07da67d7a2e5e76d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#1_rr1.wav": "f92037a1ad643c330b22257484e591a3712532e577ce10d0eb9dda2b45a63d41",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#1_rr1.wav": "0a85d53636f262c91730a808ef2c38ae0a8d2bd9fe1b39795526a77e062de29e",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A1_rr1.wav": "f19bf401923e49178fd88a0bc3076de35a5ef5af3ca1afb75f721ae9fd6214cc",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav": "5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#2_rr1.wav": "eb92c50999e9a117939de73e74b263730b66eadbdb868f67b9bd89681ed8f113",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#2_rr1.wav": "3afa6caad64d5ef3c527b8bc4c22b7a0c55bc5dfaa6701c8b2b98c53de5876ae",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav": "c39ec6c7e26dee6a3661e54a96c4a2a04bce08130864244458a7db1b627b3c93",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C3_rr1.wav": "55b246625c8a2fe71c271d2335ba6cc5f12d3cd48cc691aa047197b7f825084f",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav": "fa2784dca7e6ef639be46a2d9f129f480755b678c9cce145d257bb59839a77a9",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#3_rr1.wav": "7ad4206bebfaffe36d3c506e55670abf4a5bed9c72d52a8eea44fe5a20c62b9a",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav": "97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C4_rr1.wav": "14f3a97253046b883e9689d9fb5420b9eb69e7b65564e2396b5098f245b0cd10",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#4_rr1.wav": "f7547dc90d06e1329420f3e9db4b11d0cb616878357949884dd411ce693fc508",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#4_rr1.wav": "e7e1996aaf564294f3c0476592b3055fc00e6e6d19348172ea604170a1b07076",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav": "9b23b50db700b4b881ddac02ca8d99922d745c3cd9fcc31022b0fa48a2eec31c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C5_rr1.wav": "16c3916dbf17c878d4430fd4c5fe7b15aeb4fd0c568f651d05149b22e72c8bc8",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#5_rr1.wav": "ce6f6f9e7bfde82ce2feaa5fc3f76137b917934f54835fb43e2ca4fd62bde9c9",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#5_rr1.wav": "7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A5_rr1.wav": "105b97482af93c91e29cef8e1816091b0542ffa52997327f47c8097a05fa5a2b",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C6_rr1.wav": "178b87af471722aec4fbb7c22408e9509727d2dccd7ec927ebdec9b0d5d537ec"
+  },
+  "max_sample_shift_semitones": 2,
+  "mapping_policy": "center",
+  "release_ms": 600,
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "not_performed",
+  "sfz_envelope_equivalent": false
+}

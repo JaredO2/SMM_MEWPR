@@ -1,0 +1,83 @@
+MINIMUM NATIVE APPLICATION INSTALLATION
+
+This is a clean source distribution, not a ready-to-run offline installation.
+The research workspace, generated reports and execution caches are not included.
+The SMM_MEWPR application source has been cleaned and documented. DDSP and the A6
+research scheduler/filtered-performance workflow are outside this distribution.
+The ordinary application CLI and standalone launcher (when included) are retained.
+The original build definitions are kept; their referenced C++ test sources and
+fixture generators are included solely to preserve CMake configuration/builds.
+
+1. Install toolchains and the environments described in BEGINNER_SETUP.txt.
+   Use the existing Windows MSVC/CLion or WSL C++20 toolchain. FFmpeg, ffprobe,
+   libsndfile, Python/venvs, NumPy, SciPy, SoundFile and the Essentia TensorFlow
+   environment are required. Install the pinned MuScriptor v0.4.0 environment
+   and model as documented; restore the Demucs environment for mixed audio.
+   Basic Pitch + CFP is optional and needs ONNX Runtime and its model.
+   Follow the setup guide for model versions and licensing. No dependency or
+   model is automatically downloaded by the copy script.
+
+2. Build from the new project root. For example in the configured Windows
+   developer terminal or in Linux/WSL with the chosen compiler:
+       cmake -S . -B cmake-build-release -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+       cmake --build cmake-build-release --config Release
+       cmake -S sampler -B cmake-build-m321a -G Ninja -DCMAKE_BUILD_TYPE=Release
+       cmake --build cmake-build-m321a --config Release --target m321a_render
+   The native renderer normally needs to be built in cmake-build-m321a;
+   pass --renderer explicitly if it is in a different directory.
+
+3. Restore authorized soundbanks. The clean package contains only the input
+   folder layout, the bank definitions, and the two runtime vendor source
+   locations needed by handpan and steelpan routing. Output folders are
+   created by the application; model folders are created by their downloader
+   or by the documented setup commands. Create third_party and additional
+   instrument_incoming destinations when installing the optional dependencies
+   or extracting vendor archives. No extracted vendor license-only trees,
+   research staging notices, or synthetic demo bank fixtures are shipped.
+   Restore vendor license and attribution files together with the source
+   assets; comply with all vendor licenses. For handpan and steelpan, the
+   original vendor SFZ and the source samples verified by its parser must be
+   restored under the exact source_root paths in config/instrument_registry.json,
+   even when the prepared bank WAVs are already installed.
+
+   Registry paths and zones.tsv files identify
+   expected prepared WAV paths. ASSET_PROVENANCE.json retains their expected
+   checksums and source/mapping details. BANK_CATALOG.json and workflow settings
+   retain reconstruction information. These are runtime bank metadata, not
+   code manifests. Download original vendor sources to their documented
+   instrument_incoming paths, then import/stage the matching bank edition or
+   restore prepared bank WAVs from your authorized local archive. Some banks
+   have derived WAVs (trimmed offsets, rewrapped PCM, pitch extensions) and
+   vendor downloads alone will not necessarily match their prepared hashes.
+   See docs/INSTRUMENT_REGISTRY.txt and the setup guide. Do not edit fingerprints
+   to bypass validation. Private Pianobook samples must be obtained and staged
+   by an authorized user; do not distribute them. Private source archive references are project-relative; review the license
+   terms before distributing any restored sample audio.
+
+4. In WSL from the new root:
+       py="$HOME/.venvs/polyphony-mer/bin/python"
+       "$py" scripts/application.py doctor
+       "$py" scripts/application.py instruments outputs/instrument_inventory.json
+   If models are missing, use the documented analyze --download-models path
+   with an actual audio input and a new analysis directory after reviewing
+   model licenses. Restore banks until required programs report ready.
+   Verify the renderer version and perform a real short replacement before
+   relying on this installation. Use fresh output paths.
+
+5. Ordinary use: place compositions in standalone_input, aligned stems in
+   standalone_input/stems and solo works in standalone_input/single_instrument_song.
+   With the standalone launcher included:
+       "$py" scripts/standalone_swap.py --help
+       "$py" scripts/standalone_swap.py --renderer cmake-build-m321a/m321a_render.exe
+   For a Linux-native renderer omit .exe. The standalone launcher documents
+   Python 3.9+ and uses its own 16/4 bounded concurrency, not the A659 persistent
+   research MER service. Use a compatible interpreter/environment.
+   The lower-level application CLI remains available via application.py --help.
+   No previous checkpoints, input audio or results are transferred.
+   Sampler test fixtures are generated in the build directory by Python;
+   without Python the renderer builds but those fixture tests are skipped.
+
+This guide takes precedence over historical setup/readme references to omitted
+research components or optional DDSP. The minimum copy does not include a
+universal soundbank downloader or guarantee that every bank can be reconstructed
+from a current vendor download. Preserve the original workspace separately.

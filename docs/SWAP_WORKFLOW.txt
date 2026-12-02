@@ -1,0 +1,95 @@
+A3.2 — AUTOMATED REPLACEMENT AND EMOTION EVALUATION
+
+1. Prerequisites
+    a. A2.5 registry, handpan extension, installed sample banks, and completed
+       selection and recognition manifests. Keep the original route output intact.
+    b. Integrated native m321a_render executable, version
+       i332b2b-headroom-progress-v1. Either WSL native or Windows executable.
+    c. Existing guarded MER environment and the same four model files used in
+       the route's original analysis. No downloads are performed by swap.
+
+2. Run from the project root in WSL
+    python scripts/application.py swap SELECTION PERFORMANCE RENDERER OUTPUT \
+      --instrument meta_piano --instrument handpan --instrument marimba_t3 \
+      --instrument vibes_soft --instrument lately_bass --include-optional
+    Use absolute paths when possible. OUTPUT is a new directory or the exact
+    same run directory for resume. The performance's sibling recognition/
+    directory must contain report.json and events.json.
+
+3. Method
+    a. Reconstruct and compare the canonical performance from saved recognition
+       evidence, without rerunning recognition. Verify route and source hashes,
+       original prepared audio, both original scores and the MER model files.
+    b. Screen each requested bank, then render with the existing native dispatch.
+       Recover native headroom before final gain correction. Match RMS over the
+       common zero-padded source/render clock, including natural tail energy.
+       Reject required gain above +24 dB or sound preceding source leading silence.
+       No change to original event pitches, timing or source files.
+    c. Default: no terminal fade attenuation. --confirmed-song-fade is an explicit
+       whole-song confirmation, also requiring progressive declines in both the
+       original full song and selected stem. Detection uses their original clock,
+       not an artificially padded suffix. Unequal original/stem durations require
+       review before applying a confirmed fade. Ordinary endings keep tails.
+       Separately, the final generated replacement uses a -55 dBFS terminal
+       cutoff after gain correction and any confirmed fade. Scan 50 ms windows
+       using the highest channel RMS, including the final partial window.
+       Retain through the last window at/above the threshold. Add up to 10 ms
+       fade wholly inside the quiet suffix. Never cut/fade any original source
+       timeline, any later above-threshold window, or accompaniment. This is
+       an absolute dBFS export threshold, not a note gate or relative dB rule.
+       Untrimmed native renders remain as diagnostic evidence. Gain is not
+       recalculated after cutting the quiet suffix.
+       Piano defaults to the expert-approved 500 ms note-off damper_proxy; --piano-release-ms 90, 250, or 500 selects an
+       explicit release through a verified render-local mapping. --piano-natural
+       selects undamped recorded sample playback, still subject to terminal cutoff.
+       Options are mutually exclusive. No original bank changes or rebuild.
+    d. Use A2.4 native-rate reintegration: no processing of accompaniment except
+       unity summation, mono channel duplication if required, and zero padding.
+       Standalone works bypass mixing. Generated stereo may be averaged for a
+       mono mix; generated sample rate is adapted to the original stems.
+       Float outputs are not clipped/normalized; peaks above full scale flagged.
+    e. Evaluate the complete transformed audio as a standalone MER input, compare
+       independent normalized means against the locked original scores. Exact
+       classifier model metadata must match. No global mix RMS matching or
+       ensemble. Report separate scores and deltas, window counts and durations.
+       scores.csv contains the full-output comparison. matched_scores.csv contains
+       a sensitivity comparison using the exact original prepared 44.1 kHz frame
+       count: crop the transformed prepared copy at the original end or zero-pad
+       a shorter copy; reuse full analysis if lengths match. This never changes
+       the exported audio. Matched-duration padding does not repair missing source
+       coverage. Both use the same original scores and classifier models.
+       The existing Demucs control is retained in the route, not a
+       second reference for this pilot; author-stem reconstruction control MER
+       remains to be added for large-scale analysis.
+
+4. Checkpoints
+    a. run.json locks input fingerprints, code, renderer, models, options, order
+       and selection; compatibility.json retains all plans and rejection reasons.
+    b. Each instrument has attempt_0001/result.json plus native/, replacement.wav,
+       correction.json, mix/, transformed_analysis/. Complete attempts record
+       artifact hashes. Exact same command verifies and skips completed or rejected
+       jobs. --retry-failed retries failed/interrupted jobs in new attempt folders,
+       preserving previous evidence. Retry starts that replacement from rendering;
+       within-attempt stage reuse and corpus-wide scheduling are later work.
+    c. A changed input, code, model, registry or compatibility plan requires a new
+       run, not silent mixing of old and new results. One process per run directory.
+    d. scores.csv includes only complete two-classifier results. summary.json
+       includes failures and rejections. matched_scores.csv is kept separate.
+       A changed decay policy requires a new run directory. A successful technical run is not a
+       listening acceptance; preserve pilot audio for expert assessment.
+
+5. Tests
+    python -m unittest discover -s tests -p test_swap_workflow.py -v
+    Set M321_RENDERER to the integrated executable for the native integration test.
+    Tests use synthetic WAVs and simulated MER scores. Real MER and sample banks
+    must be exercised in the local pilot. This patch does not change C++ code.
+
+6. Decay audit
+    python scripts/decay_audit.py RENDERER NEW_OUTPUT
+    Profiles every verified original sample asset, with absolute and relative
+    -55 dB RMS endpoints. Renders one representative center note (up to 250 ms)
+    per bank view using the existing native renderer; also probes natural piano.
+    Synthetic probes are diagnostic, not research recognition inputs. DDSP is
+    listed as a separate backend. Raw sample and native-probe CSVs record hashes,
+    duration, pitch, release and RMS decay. Probe WAVs are temporary; real musical
+    renders remain in swap output. Representative probes do not qualify every note.

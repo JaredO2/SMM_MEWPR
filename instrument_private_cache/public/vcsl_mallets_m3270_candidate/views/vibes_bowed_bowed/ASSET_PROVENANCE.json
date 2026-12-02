@@ -1,0 +1,93 @@
+{
+  "instrument_id": "vcsl_vibes_bowed",
+  "limitations": "Source region volume recorded but not applied; native output uses controlled target RMS; source SFZ 5/15s release approximated by full source tail and native 200ms release; marimba crossfade performed by wrapper",
+  "loop_policy": "recorded_one_shot",
+  "mapped_pitch_count": 33,
+  "pitch_max_midi": 89,
+  "pitch_min_midi": 57,
+  "preset_id": "m3270-vibes_bowed_bowed-source-offset-trimmed",
+  "release_ms": 200,
+  "sample_count": 6,
+  "samples": [
+    {
+      "bank_wav_sha256": "2c94f62badc95722ae4cc1fd1dcf4f58d1918b811fc94ece869b0845a82375e0",
+      "max_midi": 60,
+      "min_midi": 57,
+      "root_midi": 57,
+      "sample_relative_path": "samples/5e7a3947db309528e419d393.wav",
+      "sfz_offset_frames": 8139,
+      "sfz_volume_db": 26.997378,
+      "source_pcm_sha256": "b9d7203d7e5e442eb8ef9743cadf7334a5f18d47ac203b389bbf3b775a969caf",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_A2_rr1_Main.wav",
+      "source_sha256": "4c2a8cdbfaa4ee77c9f948cae7b764ce9b316a4eb24ea58f17c45072bf12264f"
+    },
+    {
+      "bank_wav_sha256": "4fded6b7da9090dfefdded9685d16768fa99244a6511ed1b4e6caa23b8a6e1f3",
+      "max_midi": 65,
+      "min_midi": 61,
+      "root_midi": 64,
+      "sample_relative_path": "samples/942ee92af90abc54f8514bb5.wav",
+      "sfz_offset_frames": 21297,
+      "sfz_volume_db": 18.542985,
+      "source_pcm_sha256": "3427020dd3c4235862d335f1555f864e961b29452d61b7e782180981049eb866",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_E3_rr1_Main.wav",
+      "source_sha256": "bd41a203f16bf090677d8cc3ec0778c0f8865ae965cb0e5fe37c0a08ece8e09f"
+    },
+    {
+      "bank_wav_sha256": "628e4cbac8de8a7a8b911a2fc803c40617a60f4b64f169cdfd158b825dc85f89",
+      "max_midi": 70,
+      "min_midi": 66,
+      "root_midi": 67,
+      "sample_relative_path": "samples/1c3305f4fc8aa7014d5f5537.wav",
+      "sfz_offset_frames": 30973,
+      "sfz_volume_db": 23.137105,
+      "source_pcm_sha256": "7579312f3029a9bef20dd018d22b0a2b8dc79d2a87c0bb4bb2b6d7743e7f6b91",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_G3_rr1_Main.wav",
+      "source_sha256": "4b566300ee58c75de89e97278607f710ba0a807622582118d9f2e451d8bf573c"
+    },
+    {
+      "bank_wav_sha256": "303c2894714f008d69d92e027948258b203a5dcf335d76a849e70b89f8a2e092",
+      "max_midi": 77,
+      "min_midi": 71,
+      "root_midi": 74,
+      "sample_relative_path": "samples/3c7c64650ddbd9b295a59dc2.wav",
+      "sfz_offset_frames": 25041,
+      "sfz_volume_db": 21.280301,
+      "source_pcm_sha256": "fc7044158dd417cd62fcbce3db48060ee8d1b31c7e30c31acb2c5f0947c29761",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_D4_rr1_Main.wav",
+      "source_sha256": "b5a6ab0a6c51b446832bc3686e27a62489f3169182ad4c872698912536d1ece6"
+    },
+    {
+      "bank_wav_sha256": "d59e160f4973d96ab2c3104ef1e11a0fa6f40875e5da8bae9d0ae91db259cbd2",
+      "max_midi": 84,
+      "min_midi": 78,
+      "root_midi": 81,
+      "sample_relative_path": "samples/d77fdc7c6699d09942289c6d.wav",
+      "sfz_offset_frames": 15166,
+      "sfz_volume_db": 25.358496,
+      "source_pcm_sha256": "c379d1de8491f7a6ab766d0f420c21a076e5db2d61be2020877d701c704c4a5c",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_A4_rr1_Main.wav",
+      "source_sha256": "78be0c9d01f464cb76a46a398b3ae7ed412e9ae3d573f76c99a6821a1a04279f"
+    },
+    {
+      "bank_wav_sha256": "b8ed4cb280407542c77141e7688fc8909eb145a151cd57d5a4975d47bd52127e",
+      "max_midi": 89,
+      "min_midi": 85,
+      "root_midi": 88,
+      "sample_relative_path": "samples/0f8f04dc062e194d5632df02.wav",
+      "sfz_offset_frames": 4470,
+      "sfz_volume_db": 14.323067,
+      "source_pcm_sha256": "aae7c96a1b5a9eb1a2a20839654d5e30bfe64f403da72ca751eda29b22bccf64",
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_E5_rr1_Main.wav",
+      "source_sha256": "da6ea2e49db457b30e7a72e0361f7da67863ed3077977e73ff45ec09b2a91c65"
+    }
+  ],
+  "schema": "music.sample-bank/1",
+  "source_license_claim": "CC0-1.0",
+  "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+  "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+  "source_sfz_sha256": "f91fe8255aa301c522b08e5a79b35c2f01b285c7cb52e6696bfdfa1068494b5f",
+  "status": "CANDIDATE_NATIVE_PENDING",
+  "velocity_layer": "bowed",
+  "zones_sha256": "13ff842be9975fd389b1cbbd839c04e9283a187ebc62a5feeb7b9eda7c2f3675"
+}

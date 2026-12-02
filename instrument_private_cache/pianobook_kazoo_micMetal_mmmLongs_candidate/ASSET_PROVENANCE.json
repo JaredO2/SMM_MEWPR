@@ -1,0 +1,107 @@
+{
+  "articulation_group": "micMetal,metal,mmmLongs",
+  "conversion": "Lossless WAV copy; exact pitch zone/root, no loops, no pitch remapping",
+  "disclaimer": "DecentSampler UI, filter, glide, and effects not implemented by zone table",
+  "instrument_id": "pianobook_kazoo",
+  "license_name": "Pianobook EULA",
+  "license_url": "https://www.pianobook.co.uk/terms-conditions/",
+  "licensed_asset": "external-user-supplied",
+  "mapped_pitch_count": 25,
+  "native_stage_status": "CANDIDATE_ONLY_NOT_RENDER_ACCEPTED",
+  "pitch_max_midi": 79,
+  "pitch_min_midi": 55,
+  "preset_id": "pianobook-local-micMetal_metal_mmmLongs",
+  "redistributable_assets": false,
+  "release_ms_policy": "explicit_cli_arg_provisional",
+  "sample_count": 7,
+  "samples": [
+    {
+      "bank_wav_sha256": "61be280ba08b57b2a2e235ab9552c3e9649941c7b8b9f953f68becb094c3815f",
+      "midi": 57,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_A2_57_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_A2_57_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 96000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "91e1bc30f13e4c428036ce04c3cfebcdd76f501563ec6ba3b8fa69d757520714",
+      "midi": 59,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_B2_59_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_B2_59_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 84000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "f7cbd74a628d8777720d57dfe14cd471e2a7c44cbf98087080febe1949dddb8f",
+      "midi": 64,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_E3_64_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_E3_64_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 120000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "a6b6c7ce51cf3b89187526eb19f475236340f6b317fc3e301dfce4954b4fad3d",
+      "midi": 71,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_B3_71_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_B3_71_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 60000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "442fbfa91ae30838bf7b17122f569b97e8641376935cbf39185d388be3dff1fe",
+      "midi": 72,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_C4_72_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_C4_72_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 120000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "8bf9d2c58f139cddaf16792ce412895678ad77843c2b1c050785e8be6088c0fe",
+      "midi": 74,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_D4_74_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_D4_74_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 84000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    },
+    {
+      "bank_wav_sha256": "96ee94c1e14a95c306159980e08cd3576c632434a46427b9aa0884d2e83a6ddc",
+      "midi": 77,
+      "original_zip_member": "Kazoo/Samples/metal/mmmLongs/mic_F4_77_metal_sustain_rr1.wav",
+      "sample_relative_path": "samples/metal/mmmLongs/mic_F4_77_metal_sustain_rr1.wav",
+      "wave": {
+        "channels": 2,
+        "frames": 72000,
+        "rate": 48000,
+        "width_bytes": 3
+      }
+    }
+  ],
+  "schema": "music.sample-bank/1",
+  "source_bank_archive_local_only": "instrument_incoming/Kazoo(2).zip",
+  "source_bank_archive_sha256": "8027c7b423f09ecd0c054e7211ea128205426c4a9f667179463e631d2fa9949c",
+  "zones_sha256": "53b5ecaa06d611697d64db1b94fe42c14000f2620df9c4fdbfc190beae3be868"
+}

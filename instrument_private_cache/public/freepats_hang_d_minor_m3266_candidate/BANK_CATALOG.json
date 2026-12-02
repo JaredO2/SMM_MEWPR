@@ -1,0 +1,102 @@
+{
+  "instrument_id": "freepats_hang_d_minor",
+  "note": "Files under assets/ preserve all 51 original source WAV bytes; views contain hardlinks or byte-identical copies.",
+  "pitch_coverage": [
+    57,
+    62,
+    64,
+    65,
+    67,
+    69,
+    70,
+    72,
+    74
+  ],
+  "sample_count": 51,
+  "schema": "music.m3266-staged-bank/1",
+  "source_lock_sha256": "3f17d25370266d461bc1415c7c8fd9601086c9da43c5d2cff86651f4492e53ba",
+  "source_sample_hashes": {
+    "samples/A3_01.wav": "5ecc30586aec12b092b7b5d8693dafc774e6430fb9d7c152cb71623962011db0",
+    "samples/A3_02.wav": "0a85fec38a8ca2e2f84325658450f5dcc5ade63ec7215c8468069b484dda97f2",
+    "samples/A3_03.wav": "27ad8cd2f9cbc0cc9ec11c931891a1d446226f247fd5f98af5ac5b2bef98c9d3",
+    "samples/A3_04.wav": "1c7446e52ec7161aa2794425bf9d03a37ca8257ba1612602022665506fa79b56",
+    "samples/A3_05.wav": "666f7449acca24164c8db3ebdbb9e621bac703cc43099a57747dd413a46d93d1",
+    "samples/A4_01.wav": "84db6abe8d6cf150d57fb741b1306206d5cdf0e73838f831b0f95648adade772",
+    "samples/A4_02.wav": "5590e7818cf6154e1220a6670f8186e6c1b247e9f7c25d66ea5747fb5122cc22",
+    "samples/A4_03.wav": "5d59932854031aa592aea4e0ffc7813fe72bff8bedd014683c8b286e7975c9a3",
+    "samples/A4_04.wav": "0d329ff588d7ea235f0e10db76ca3fe758451e0004ba6d89e5e7d243a1d89547",
+    "samples/A4_05.wav": "469a26a31dcfb79d4ec87004a31f31f6fcfea455fa6c9ea3009f2333fae35dc1",
+    "samples/A4_06.wav": "0e506d2074d4a9bc5534df058cd28614d8482e7c1fd7f9e2da08a53a49310cc6",
+    "samples/Bb4_01.wav": "4bce39112316b394b47b206bdf8bbd74d006440555aaecee2b441f0d1ffffc7d",
+    "samples/Bb4_02.wav": "36525dd5f2be614eac023cb45c7b3a1e9a1965b954283c1bc15998ed3219a0c5",
+    "samples/Bb4_03.wav": "71b50db8f8b4d81ddf397151222c7da1faf18229267086228486fe5009faa892",
+    "samples/Bb4_04.wav": "cd5577eeeec9bdb1037f395fba3a3dc2713aaecfa938295e49640f965bee62dc",
+    "samples/Bb4_05.wav": "51342116bce593173e28921a3417c0cc4d4c12d3e4067b6041bd99f266adb29a",
+    "samples/C5_01.wav": "730d422e0b05e2cedced02e1995d49e0316c6ee7f6885a7b793a2fb92aa2b46b",
+    "samples/C5_02.wav": "3542f59280deb43b59d566f7880eeb7491ac962cecaf0bc1386414e82191fa3b",
+    "samples/C5_03.wav": "6c1aae1844e56fb96efbc426712a6945a15aad140456315fbf9973d857f9bb64",
+    "samples/C5_04.wav": "9185e6be28967dd62f6c0aca0df6a1e96aa58be95970d1b880f23f103d2b409e",
+    "samples/C5_05.wav": "d3837d3fbac05b95ba8abcedaaca46487cfd73ad5c0a6bf6e572fd9607150a12",
+    "samples/D4_01.wav": "0b181061e61eb5273c7d95ec84f3963b9adc64724b678f2175e7eef598fffb00",
+    "samples/D4_02.wav": "2cc2609e05fa2b7710590f0dce919dd1f44d8a5e4f77685e08a3a2599ad14960",
+    "samples/D4_03.wav": "89272f76c0b8a96e98544539bca587f92ac4959ec06171cab0d1e8ca943c47fd",
+    "samples/D4_04.wav": "65343d8ac051e82f5f36fc29c10eeff08f69da8e5ea5e03b4108759948feea6f",
+    "samples/D4_05.wav": "7fc8d5d4d2f220ebb2867e77a73d56b6dc5d4a5f138d644ddf04d87a6e388b6e",
+    "samples/D4_06.wav": "f66b7db1ea382c6be7f656a00e5cb71cfc1cecf58be4f9ca66ce6d5bd961a922",
+    "samples/D4_07.wav": "c106d9c3cffe140ef3663e8835f08f01fdbc8f3b360ada25e1bef0d22d17ed08",
+    "samples/D5_01.wav": "1ac3c2841429e9b8357d466876718a9a2bf6ff7fc4b35540befeebc11be05cee",
+    "samples/D5_02.wav": "6f2fe412568526246b7838b249c1c6021663b5f3111c09bfc421a4154c3af50d",
+    "samples/D5_03.wav": "11525fa4e9a76751764eed3ae5a19f062ec7adb7dee27d7cc121031b009b467c",
+    "samples/D5_04.wav": "3767f917d162543d973de99dc05c49da70292f3a8cd1bb6e35e4e0f84d590888",
+    "samples/D5_05.wav": "d94693e52f6cb901dc4ec69bf143152d7e21f597eaf2be78012689593b65454b",
+    "samples/E4_01.wav": "c95be9ba859fcd988ad5b5a15cf57e7bdb67e85d4ceb2848a4342a27771f64c9",
+    "samples/E4_02.wav": "c10aee4a984a91c2e8bbf96aec71083b54ad0ab8a48fa4e2bd8726b19d38e334",
+    "samples/E4_03.wav": "088de04f7c447f15cc6c689b60034fb98fbcfb76e99c8380ce21d5830ab14b2c",
+    "samples/E4_04.wav": "5534d7dffb212230d39b8e08143ce53ce13d2b3ac1f5f43c6831e54f5a038387",
+    "samples/E4_05.wav": "5371138429d70e79df7f38e3856699ec2676e77d1ee9741cc544c812a2d7a08c",
+    "samples/E4_06.wav": "21ace01b20c700060097172a015d98bd60333291b010f0a32460d3623c454a66",
+    "samples/F4_01.wav": "627843c7a7a83b7419f7b0d6c5ff6db7a9817b8a85611655a6e93b057d17287a",
+    "samples/F4_02.wav": "25837d480f311c27617538856958b5bd149ba573e50c6db5d043418f4b839f8e",
+    "samples/F4_03.wav": "848cbaf9b2a1571f542ba379b9affbdd1813dcb44e0619c919376940e726b868",
+    "samples/F4_04.wav": "16b400ea66641b6555d84b2fadbc91e0657945d5da63f28ecfd09fd185854a96",
+    "samples/F4_05.wav": "b8bf135765936441ba1172ba76a4c7ee8e2c91308db93702676074dee3b19cab",
+    "samples/F4_06.wav": "489e51b2ae98882ba75213b28ac9be9a8068b60f1a3444be74f19471dedcb940",
+    "samples/G4_01.wav": "172f5e2ec171222ee9258e752d905835fe03c5f94e2a1fec0190cb8957c2a96e",
+    "samples/G4_02.wav": "f06c658be8c0d8b3eaab021d564c8254c3ec2e0d22492f40ec9bf43e28690144",
+    "samples/G4_03.wav": "6b7148c0ed249a62b6f81f92367e4aacd5ba01a1e47053efef5b7bb6a4f40974",
+    "samples/G4_04.wav": "2300ea2d0b2c51076e314fb91fb55088946421a58d033b3fa557a4f19b9e264e",
+    "samples/G4_05.wav": "2370931d79a65461438eb35456f860dbe6ea9b8b5c6aa4d08a0069c483f1ee21",
+    "samples/G4_06.wav": "839b663fa8909309fda662d33e7d7dd0a277ec72d4661412cc2f0c0ac6956f85"
+  },
+  "source_sfz_sha256": "90412aa8ce47dd2370f6f93a0caeb8ca273fa3b2b4ca834cc949590a6fd27ab5",
+  "views": {
+    "slot_00": {
+      "provenance_sha256": "fd37a6c5489b0b280763d4025652d05976a8c4112d99d5ad0272fecd7fbd5d7e",
+      "zones_sha256": "7a7faee1e4d5e5720ba929267767f919f932707974dea46817e87cce5904ff2a"
+    },
+    "slot_01": {
+      "provenance_sha256": "4997e5b0a8f6d9e6aa9af01d9087cf75e140e08366d569df7e29d5929e88203c",
+      "zones_sha256": "9d5d6289be675d36a042382f10653965cd7e4dade295fbe8dbba21624f141bbb"
+    },
+    "slot_02": {
+      "provenance_sha256": "99462d7e71533095767545a605df39a76139a83b2e551adbb099120a7b984767",
+      "zones_sha256": "eccc4e0ff6653f29fec224b9c617f8157dc79a504a895c9dc04cbdb5c3cfe64b"
+    },
+    "slot_03": {
+      "provenance_sha256": "738b68f9b23314767ff1a183a780f6ef6f3f6b56fa051eb1c290e8f8372704e4",
+      "zones_sha256": "30d9d524e8a9fcfbaaf085b75263fb1804a6b5b201d2227778465dcf60a42fae"
+    },
+    "slot_04": {
+      "provenance_sha256": "6d93734e5f424c3660038ba8331e1acbff97692dcf2a9177ab237f6d13225507",
+      "zones_sha256": "dcca9b2be8f3163d2dbdd3fd04b7bf90caeac2125268482dcc2a9b1c5d002c07"
+    },
+    "slot_05": {
+      "provenance_sha256": "99c5e5f144e0869cbb64d70214234f595dbde2ee4d6e310b4a81f5c98f34941a",
+      "zones_sha256": "a56d181e53d132e00727d8ce2a6b023729f170986688165443961dcc74536ebd"
+    },
+    "slot_06": {
+      "provenance_sha256": "08d1380e187cfef6a04d7788c6588c6d25f111c8be5c43e0ae45a6fe63fa6cde",
+      "zones_sha256": "c50e44e2a45d191b74ed36dded202001c51010b811881404239fa4d2dcd874d2"
+    }
+  }
+}

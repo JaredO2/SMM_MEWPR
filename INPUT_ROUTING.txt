@@ -1,0 +1,38 @@
+Input routing policy (inventory schema 2)
+
+Root audio_input/ files are assumed to be mixes. Matching supplied stems
+in stems/ take precedence; otherwise Demucs is required. Invalid or ambiguous
+associations remain blocked. Supplied stem isolation and completeness must
+be checked before replacement.
+
+Complete single-instrument works are placed directly in
+ audio_input/single_instrument_song/.
+They bypass Demucs and reintegration. Original and replacement MER still run.
+The replacement audio itself is the transformed composition.
+
+Orphan stems retain their standalone inventory classification, but require
+explicit review of isolation and intended use before execution. They are not
+automatically declared complete solo works. Nested solo folders are ignored.
+The existing --demucs option remains accepted for root inputs only; it does
+not override author stems. Directory-name matching is case-insensitive;
+multiple directory names differing only by case are rejected.
+
+The inventory is read-only. It does not execute Demucs, synthesis, mixing or
+MER. requires_demucs, requires_reintegration and requires_orphan_review
+are routing metadata for downstream orchestration. No recognition, synthesis,
+MER or alignment settings are changed.
+
+Supplied stem timing is authoritative. Preserve leading, internal and trailing
+silence and the original timeline. Duration differences are informational.
+Do not trim, shift, repeat, stretch, normalize or otherwise alter a supplied
+stem. Gain and fade corrections apply only to the generated replacement.
+
+Application routing
+
+The application prepare command executes original MER, routes supplied stems
+or invokes Demucs, and evaluates a Demucs source-sum control. Selection
+requires confirmation of target isolation and supplied-set completeness.
+The reintegrate command uses the common native stem sample rate and sums
+from sample zero at unity gain. Only the generated replacement is adapted
+to that clock. Mixed source rates require review. Solo routes return the
+generated recording without a mixing operation.

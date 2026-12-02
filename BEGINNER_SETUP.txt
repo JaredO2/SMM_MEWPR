@@ -1,0 +1,691 @@
+Development environment setup guide
+
+SMM_MEWPR
+Windows 11 (64-bit) · CLion · Visual Studio 2026 Community · WSL 2 / Ubuntu
+Applies to SMM_MEWPR.zip. Instructions reviewed November 27, 2026.
+
+This guide is intended for new programmers configuring the project on Windows. It assumes
+familiarity with terminals, file paths, and basic programming concepts, but no prior experience with
+CLion, MSVC, CMake, WSL, or the project's audio processing dependencies. Refer to README.md and
+CMakeLists.txt for the technical configuration.
+
+1. What you are installing
+
+The project replaces one instrument in an aligned audio recording. It recognizes notes in an
+isolated instrument stem, synthesizes those notes using a different instrument, matches the
+replacement's level, and optionally combines it with the remaining stems. Emotion classification is
+a separate optional operation.
+
+  -----------------------------------------------------------------------------------------------------
+  Tool                              Purpose                           Where it runs
+  --------------------------------- --------------------------------- ---------------------------------
+  CLion                             Opens, builds and debugs the      Windows
+                                    source project                    
+
+  Visual Studio 2026 Community      Supplies the Microsoft C++        Windows
+                                    compiler (MSVC), Windows SDK,     
+                                    CMake and Ninja                   
+
+  CMake                             Reads the project's               Windows
+                                    CMakeLists.txt and generates      
+                                    build instructions                
+
+  Ninja                             Executes those build instructions Windows
+
+  Python 3.12                       Generates native sampler test     Windows
+                                    audio                             
+
+  WSL 2 with Ubuntu 24.04 LTS       Provides Linux, Bash and the      Windows-hosted Linux
+                                    Python environments for audio     
+                                    processing                        
+
+  MuScriptor 0.4.0 and CUDA-enabled Default note recognizer           Ubuntu
+  PyTorch                                                             
+
+  Recorded instrument sample bank   Supplies the replacement          Shared project files
+                                    instrument sound                  
+
+  ONNX Runtime and Basic Pitch      Optional alternative recognizer   Windows C++ and Ubuntu Python
+  model                                                               
+  -----------------------------------------------------------------------------------------------------
+
+The recommended arrangement is CLion + MSVC for native Windows programs, WSL for Python recognition
+and orchestration. Do not select a Linux compiler for the Windows build. You do not need to open the
+Visual Studio editor to use its compiler.
+
+Before starting
+
+-   Use a supported 64-bit Windows 11 PC with administrator access, an Internet connection, and
+    hardware virtualization enabled. This guide assumes an x64 Intel or AMD processor, not Windows
+    on ARM.
+-   As practical planning recommendations, allow at least 16 GB RAM (32 GB preferred) and
+    approximately 50–100 GB free storage, depending on installed models and instrument banks. These
+    are not measured minimum requirements.
+-   The default recognizer requires a CUDA-capable NVIDIA GPU, a compatible Windows NVIDIA driver,
+    and a compatible PyTorch build. A CPU-only or AMD-only computer can build and test the native
+    code and use the Basic Pitch + CFP alternative in section 10. The supplied MuScriptor
+    integration does not implement CPU fallback.
+-   Have the source ZIP available. It does not include pretrained models, real sample WAVs, or
+    compiled executables. The default model's CC BY-NC 4.0 license restricts commercial use; review
+    its terms before using it. Also follow the license of each sample bank and source recording.
+
+2. Terminal environments
+
+Use the terminal specified for each command block. Resolve failed commands before proceeding.
+
+  Terminal                             Typical prompt                     Example folder
+  ------------------------------------ ---------------------------------- ---------------------------------------------
+  Windows PowerShell                   PS C:\>                            .
+  Visual Studio Developer PowerShell   PowerShell with MSVC initialized   Same Windows folder
+  Ubuntu / Bash (WSL)                  username@computer:~$               .
+
+Both shells must be opened in the same extracted SMM_MEWPR directory. Adjust paths
+consistently if using another location.
+
+3. Extract the source project
+
+    a.  Extract SMM_MEWPR.zip to a writable parent directory. Use another writable location if
+        necessary and adjust the example paths.
+    b.  Verify that . directly contains CMakeLists.txt, README.md,
+        src, include, sampler, scripts, config and sample_banks.
+
+Checkpoint — Windows PowerShell:
+
+cd .
+Test-Path .\CMakeLists.txt
+Test-Path .\sampler\CMakeLists.txt
+
+Both checks should return True. Run subsequent project commands from this root directory unless
+specified otherwise.
+
+4. Install Visual Studio 2026 Community
+
+    a.  Visit https://visualstudio.microsoft.com/downloads/. Find Visual Studio Community 2026 and
+        download the installer. Community is subject to Microsoft's license eligibility; it is intended,
+        among other permitted uses, for individual developers and qualifying educational or research
+        use.
+    b.  Launch the installer with administrator privileges.
+    c.  On the Workloads page, select Desktop development with C++.
+    d.  In Installation details / Individual components, verify that the following are selected (version
+        labels may vary with updates):
+        -   Current MSVC C++ x64/x86 build tools for Visual Studio 2026.
+        -   A supported Windows SDK (Windows 11 SDK recommended).
+        -   C++ CMake tools for Windows (provides CMake integration and Ninja).
+    e.  Keep the normal recommended workload components. No .NET, game development, mobile, web or Linux
+        C++ workload is needed for this guide.
+    f.  Install the workload and restart if required. For an existing installation, use Visual Studio
+        Installer > Modify.
+
+Open Developer PowerShell for VS 2026 with the x64 environment initialized. It is available from the
+Start menu or Tools > Command Line > Developer PowerShell in Visual Studio. Use PowerShell rather
+than Command Prompt for the examples below.
+
+Checkpoint — Developer PowerShell:
+
+cl
+cmake --version
+ninja --version
+
+Verify that MSVC reports an x64 target, CMake is at least 3.21, and Ninja is available. A
+missing-source diagnostic from cl is expected. The core project declares CMake policies through 4.4
+but does not require that exact version. If CMake or Ninja is missing, install the C++ CMake tools
+component or standalone tools, update PATH, and reopen Developer PowerShell.
+
+Official installation help: https://learn.microsoft.com/visualstudio/install/ and
+https://learn.microsoft.com/en-us/cpp/build/vscpp-step-0-installation.
+
+5. Install Windows Python
+
+The native sampler's regression tests generate their own test WAV files using Windows Python. This
+installation is independent of Python inside Ubuntu.
+
+    a.  Install the official Python install manager from https://www.python.org/downloads/windows/ and
+        reopen PowerShell.
+    b.  Install Python 3.12 with the manager:
+
+py install 3.12
+py -3.12 --version
+
+If the older Python launcher is already installed and py install is not recognized, check
+py -3.12 --version first. If 3.12 is unavailable, use the official Python installer/manager
+instructions instead of changing unrelated system files.
+
+Expected: Python 3.12.x. Native CTest fixture generation requires no additional Python packages.
+
+6. Install and configure CLion
+
+6.1 Install the IDE
+
+    a.  Download the Windows installer from https://www.jetbrains.com/clion/download/. This guide
+        follows the CLion 2026.3 settings layout; newer releases may use slightly different labels.
+    b.  Install CLion with the default settings.
+    c.  Complete first-run configuration and select a license appropriate to the intended use
+        (non-commercial or commercial).
+    d.  Open the project root, ., in CLion.
+
+CLion's integrated terminal does not necessarily initialize the MSVC environment. Use Developer
+PowerShell for the command-line MSVC builds below.
+
+6.2 Configure the Visual Studio toolchain
+
+    a.  Open File > Settings (shortcut Ctrl+Alt+S).
+    b.  Navigate to Build, Execution, Deployment > Toolchains.
+    c.  Click +, choose Visual Studio, and name the toolchain MSVC 2026.
+    d.  Select the detected Visual Studio 2026 Community installation. If not detected, browse to the
+        actual Visual Studio installation directory shown by Visual Studio Installer.
+    e.  Select architecture amd64 or x64 (the label can vary). Leave C and C++ compilers on
+        auto-detected MSVC (cl.exe). Do not choose the bundled MinGW compiler.
+    f.  Select bundled CMake and bundled Ninja if available, or the installed compatible versions. Keep
+        the default supported MSVC debugger.
+    g.  Wait for CLion to finish detecting the tools. Resolve any red error indicators. Click Apply.
+
+6.3 Create the core CMake profile
+
+Go to Settings > Build, Execution, Deployment > CMake. Add or edit a profile as follows:
+
+  Field             Value
+  ----------------- ------------------------------------------------
+  Name              Release (or Windows Release)
+  Build type        Release
+  Toolchain         MSVC 2026
+  Generator         Ninja (not Ninja Multi-Config)
+  Build directory   cmake-build-release
+  CMake options     -DBUILD_TESTING=ON -DPOLYPHONY_ENABLE_ONNX=OFF
+  Build options     Leave blank
+
+Disable unused default profiles if desired. Apply the settings, then reload CMake (use Tools >
+CMake > Reload CMake Project, or the reload notification). Configuration output should identify the
+Microsoft compiler and finish without errors.
+
+Select the polyphonic_demo target and choose Build > Build Project. The executable is a command-line
+application requiring audio and output arguments; it has no graphical interface.
+
+Official CLion references:
+https://www.jetbrains.com/help/clion/quick-tutorial-on-configuring-clion-on-windows.html,
+https://www.jetbrains.com/help/clion/how-to-create-toolchain-in-clion.html and
+https://www.jetbrains.com/help/clion/cmake-profile.html.
+
+7. Build and test both native programs
+
+The root CMake project builds the recognizer, but not the native sample renderer. The sampler folder
+is a separate CMake project. Build both before running instrument replacement.
+
+Use Visual Studio Developer PowerShell. Avoid concurrent builds in the same directory. Reuse the
+CLion build directory only if its CMake, Ninja and compiler selections are compatible; otherwise
+reset the CMake cache or use a fresh build directory.
+
+cd .
+cmake -S . -B cmake-build-release -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DPOLYPHONY_ENABLE_ONNX=OFF
+cmake --build cmake-build-release --config Release --parallel 2
+ctest --test-dir cmake-build-release --output-on-failure
+
+Expected: 9 core tests, zero failures.
+
+Build the sampler with the Windows Python interpreter specified explicitly:
+
+$pythonExe = (py -3.12 -c "import sys; print(sys.executable)").Trim()
+cmake -S sampler -B cmake-build-m321a -G Ninja -DCMAKE_BUILD_TYPE=Release "-DPython3_EXECUTABLE=$pythonExe"
+cmake --build cmake-build-m321a --config Release --parallel 2
+ctest --test-dir cmake-build-m321a --output-on-failure
+
+Expected: 2 sampler tests (m321a_generate_fixtures and m321a_sampler_contract) with zero failures.
+If only one test appears or the sample fixture is missing, check that CMake found Windows Python and
+configure the sampler again. These tests generate synthetic WAVs; they do not require a purchased or
+downloaded instrument bank.
+
+Check both executables:
+
+Test-Path .\cmake-build-release\polyphonic_demo.exe
+Test-Path .\cmake-build-m321a\m321a_render.exe
+.\cmake-build-release\polyphonic_demo.exe --timing-clock-version
+.\cmake-build-m321a\m321a_render.exe --renderer-version
+
+Expected: True, True, i332-window-clock-v3-verified, and i332b2b-headroom-progress-v1. These strings
+are internal compatibility identifiers; the Python workflow checks them. If they differ, rebuild
+from this source distribution.
+
+These checks verify executable availability and startup, not model inference. ONNX is disabled
+initially because MuScriptor uses Python rather than the C++ ONNX adapter.
+
+Optional: To browse or debug the sampler directly in CLion, open its sampler folder as a separate
+project in a new window, choose the same MSVC toolchain, and configure a distinct build directory.
+The command-line build above is sufficient; an additional CLion project is not required.
+
+8. Install WSL 2 and Ubuntu
+
+8.1 Install Linux
+
+Run in an elevated Windows PowerShell:
+
+wsl --install -d Ubuntu-24.04
+
+If the distribution name is unavailable, run wsl --list --online to see the available names; choose
+Ubuntu 24.04 LTS if listed. If WSL is already installed, check its distributions rather than
+reinstalling them. Restart Windows when instructed. Then run:
+
+wsl --update
+wsl --list --verbose
+
+The Ubuntu distribution should be listed with VERSION equal to 2. If it is version 1, use
+wsl --set-version Ubuntu-24.04 2 with its actual listed distribution name. This conversion may
+require free storage. If virtualization is disabled, see the Microsoft WSL installation help before
+changing firmware settings.
+
+Launch Ubuntu 24.04 and complete initial Linux account setup.
+
+8.2 Install Ubuntu tools
+
+Run in Ubuntu, not PowerShell:
+
+sudo apt update
+sudo apt install -y python3 python3-venv python3-pip libsndfile1 ffmpeg build-essential cmake ninja-build curl
+python3 --version
+
+Ubuntu 24.04 normally supplies Python 3.12. Use virtual environments for project dependencies rather
+than installing packages into the system Python with sudo pip install.
+
+Check that Ubuntu can access the native Windows executable:
+
+cd .
+pwd
+ls CMakeLists.txt sampler/CMakeLists.txt
+./cmake-build-m321a/m321a_render.exe --renderer-version
+
+Expected: the project path, both filenames, and i332b2b-headroom-progress-v1. If the .exe does not
+launch, confirm it works in Developer PowerShell and that WSL Windows interoperability is enabled.
+No Linux rebuild is required for this Windows/WSL arrangement.
+
+Keep virtual environments and model caches in the Linux home directory (~); keep this Windows
+project and its input/output audio on /mnt/c. Do not mix Windows and Linux Python executables or
+CMake build caches.
+
+Official WSL instructions: https://learn.microsoft.com/en-us/windows/wsl/install and
+https://learn.microsoft.com/en-us/windows/wsl/setup/environment.
+
+9. Install the default recognizer (MuScriptor)
+
+Skip to section 10 if the computer has no compatible NVIDIA CUDA GPU or if the model's
+non-commercial license is unsuitable.
+
+9.1 Check GPU access
+
+Install or update the Windows NVIDIA driver from https://www.nvidia.com/Download/index.aspx. Restart
+Windows if needed. In Ubuntu, run:
+
+nvidia-smi
+
+Expected: information about the NVIDIA GPU and driver. If this command is not on PATH, try
+/usr/lib/wsl/lib/nvidia-smi. If neither works, consult NVIDIA's WSL guide. Do not install Linux
+NVIDIA display drivers or the cuda-drivers package inside WSL. The Windows driver provides the GPU
+interface. A full CUDA developer toolkit is not normally required for running prebuilt PyTorch
+wheels.
+
+9.2 Create a Python environment
+
+The following uses the existing default interpreter location expected by the source. Run in Ubuntu:
+
+mkdir -p "$HOME/.venvs"
+python3 -m venv "$HOME/.venvs/i334c-muscriptor"
+source "$HOME/.venvs/i334c-muscriptor/bin/activate"
+python -m pip install --upgrade pip
+
+Use the installation selector at https://pytorch.org/get-started/locally/ (Linux, Pip, Python) to
+install a CUDA-enabled PyTorch wheel compatible with the GPU architecture and Windows driver. The
+CUDA version reported by nvidia-smi indicates driver capability, not an installed toolkit version.
+
+Then install the remaining packages:
+
+python -m pip install "muscriptor==0.4.0" numpy scipy soundfile huggingface_hub
+python -m pip check
+python -c "import torch, importlib.metadata as m; from muscriptor import TranscriptionModel; import numpy, scipy, soundfile; print('MuScriptor:', m.version('muscriptor')); print('PyTorch:', torch.__version__); print('CUDA:', torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'No CUDA GPU')"
+
+Expected: MuScriptor 0.4.0, a compatible PyTorch version, CUDA: True, and your GPU name. If
+installing the package changes the PyTorch wheel, recheck dependency compatibility and CUDA before
+continuing. nvidia-smi working by itself does not establish that PyTorch can perform inference.
+
+9.3 Obtain the exact pretrained model
+
+The recognizer requires two files from the pinned Hugging Face revision in
+scripts/instrument_replacement/ms_model.json. It verifies both SHA-256 checksums and does not
+automatically substitute other weights.
+
+    a.  Create or sign into an account at https://huggingface.co/.
+    b.  Visit https://huggingface.co/MuScriptor/muscriptor-small, review the CC BY-NC 4.0 terms and
+        accept/request model access.
+    c.  Create an authorized read-access token. Do not store it in source files or diagnostic logs.
+    d.  In the active Ubuntu environment, run hf auth login and follow its prompt. If the installed CLI
+        is older, consult the official Hugging Face authentication instructions.
+    e.  Run the following from the project root to download and verify the pinned revision in the
+        Hugging Face cache under the Linux home directory.
+
+cd .
+python - <<'PY'
+import hashlib
+import json
+from pathlib import Path
+from huggingface_hub import hf_hub_download
+
+meta = json.loads(Path('scripts/instrument_replacement/ms_model.json').read_text())
+for filename, key in [('model.safetensors', 'weights_sha256'), ('config.json', 'config_sha256')]:
+    path = Path(hf_hub_download(meta['repo'], filename, revision=meta['revision']))
+    with path.open('rb') as f:
+        digest = hashlib.file_digest(f, 'sha256').hexdigest()
+    if digest != meta[key]:
+        raise SystemExit(f'Checksum mismatch: {filename}')
+    print(f'Verified: {filename}')
+PY
+
+Expected: Verified: model.safetensors and Verified: config.json. A 401/403 error means access or
+authentication needs attention. If the revision is missing or a checksum differs, stop and request
+the compatible model from its authorized source; do not edit the fingerprints to bypass
+verification.
+
+Check that the replacement interface opens:
+
+bash scripts/instrument_replacement/replace.sh --help
+
+Expected: CLI usage information. The launcher selects the configured interpreter automatically;
+override it with MUSCRIPTOR_PYTHON if required.
+
+References: https://pypi.org/project/muscriptor/0.4.0/,
+https://huggingface.co/docs/huggingface_hub/en/quick-start,
+https://docs.nvidia.com/cuda/wsl-user-guide/.
+
+10. Optional recognizer: Basic Pitch + CFP
+
+Basic Pitch is a second note-recognition backend. The C++ part runs an ONNX model and the Ubuntu
+Python part applies CFP verification. This is the alternative when the default CUDA environment is
+unavailable. It does not need MuScriptor or an NVIDIA GPU.
+
+10.1 Install the native ONNX Runtime dependency
+
+    a.  Open https://github.com/microsoft/onnxruntime/releases. Obtain an official Windows x64 CPU
+        binary distribution, not the source archive, GPU package or ARM package. ONNX Runtime 1.32.0 was
+        used as the prior development baseline; select that release if available and compatible, or a
+        compatible current release. This guide does not certify other versions.
+    b.  Extract it into third_party/onnxruntime-win-x64-1.32.0 (adjust the name to match the actual
+        extracted release). The root must contain include and lib; the header onnxruntime_cxx_api.h and
+        the library onnxruntime.lib must exist. onnxruntime.dll must be under lib or bin.
+    c.  In Developer PowerShell, configure CMake with the actual ONNX Runtime directory.
+
+cd .
+$ort = 'third_party/onnxruntime-win-x64-1.32.0'
+Test-Path "$ort/include/onnxruntime_cxx_api.h"
+Test-Path "$ort/lib/onnxruntime.lib"
+cmake -S . -B cmake-build-release -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DPOLYPHONY_ENABLE_ONNX=ON "-DONNXRUNTIME_ROOT=$ort"
+cmake --build cmake-build-release --config Release --parallel 2
+ctest --test-dir cmake-build-release --output-on-failure
+
+Both Test-Path checks should be True. CMake copies the runtime DLL beside polyphonic_demo.exe. If a
+DLL is missing at startup, check the distribution and the Visual C++ runtime installation, not an
+unofficial DLL download site.
+
+To keep CLion's configuration consistent, change the Release profile's CMake options to
+-DBUILD_TESTING=ON -DPOLYPHONY_ENABLE_ONNX=ON -DONNXRUNTIME_ROOT=third_party/onnxruntime-win-x64-1.32.0,
+using your real path. Reload CMake. The sampler needs no ONNX changes.
+
+10.2 Obtain the ONNX model and Python packages
+
+In Ubuntu:
+
+cd .
+mkdir -p models/basic_pitch
+curl --fail --location https://raw.githubusercontent.com/spotify/basic-pitch/main/basic_pitch/saved_models/icassp_2022/nmp.onnx -o models/basic_pitch/nmp.onnx
+sha256sum models/basic_pitch/nmp.onnx
+
+The required SHA-256 (from scripts/instrument_replacement/recognize.py) is:
+
+2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec
+
+The public repository may change. If the download fails or the checksum differs, obtain the matching
+original nmp.onnx from an official Basic Pitch package or historical release. Do not bypass the
+check. The project does not require the Spotify Python package for inference because its ONNX
+adapter is native C++.
+
+Create the alternate environment:
+
+python3 -m venv "$HOME/.venvs/i334b-basicpitch"
+"$HOME/.venvs/i334b-basicpitch/bin/python" -m pip install --upgrade pip
+"$HOME/.venvs/i334b-basicpitch/bin/python" -m pip install numpy scipy soundfile
+"$HOME/.venvs/i334b-basicpitch/bin/python" -m pip check
+bash scripts/instrument_replacement/replace.sh --backend basicpitch-cfp --help
+
+The launcher automatically selects this environment with --backend basicpitch-cfp. The full
+invocation also needs --bp-exe and --bp-model, as shown below.
+
+Reference: https://github.com/spotify/basic-pitch and
+https://onnxruntime.ai/docs/get-started/with-cpp.html.
+
+11. Prepare a real instrument bank and source audio
+
+11.1 Instrument samples
+
+The project supplies bank definitions (e.g., sample_banks/meta_piano_v02_v1/zones.tsv) and
+provenance records, but not the recorded WAVs. Each zones.tsv maps note ranges to sample files
+resolved relative to the table's directory.
+
+For a first real instrument, use Meta Piano:
+
+    a.  Download the Meta Piano WAV release from
+        https://github.com/facebookincubator/Meta-open-sound/releases and review its CC0 license.
+        Extract the samples and license to instrument_incoming/MetaPianoSource, preserving the original
+        filenames and Vel02 velocity layer.
+    b.  In Ubuntu, run the meta_bank importer from the project root. Use a new output directory to
+        preserve the supplied manifest-only bank. Adjust the source path as needed.
+
+cd .
+python3 scripts/workflow_functions.py meta_bank --root "$PWD" --instrument piano --source-dir instrument_incoming/MetaPianoSource --out "$PWD/sample_banks/user_meta_piano" --layer Vel02 --release-ms 90
+
+If the component reports missing notes, inspect the extracted source layout, filenames and layer. Do
+not rename or synthesize missing samples simply to satisfy its checks.
+python3 scripts/workflow_functions.py meta_bank --help displays supported arguments. If the current
+vendor archive is incompatible, obtain a compatible source release or a correctly staged bank from
+the project provider. Real vendor asset import has not been tested on this guide's Windows setup.
+
+    c.  Check that the new bank contains zones.tsv, ASSET_PROVENANCE.json and sample WAVs at the
+        relative paths listed in the zone table. This quick check works for any such bank:
+
+python3 - <<'PY'
+import csv
+from pathlib import Path
+p = Path('sample_banks/user_meta_piano/zones.tsv')
+with p.open(newline='') as f:
+    rows = list(csv.DictReader(f, delimiter='\t'))
+missing = [r['wav'] for r in rows if not (p.parent / r['wav']).is_file()]
+print('Zones:', len(rows), 'Missing WAV files:', len(missing))
+if missing:
+    print('\n'.join(missing[:10]))
+    raise SystemExit(1)
+PY
+
+Expected for a full piano bank: 88 zones and zero missing WAVs. Sample rates inside an instrument
+bank may differ from the recording rate. The native renderer handles playback at the required output
+rate. A previously staged, valid bank can instead be copied into the project with its relative
+layout intact; use its own provenance file rather than claiming it matches a different bank.
+
+11.2 Input audio
+
+For initial testing, use a licensed or otherwise authorized isolated instrument stem (approximately
+5–20 seconds) within the replacement bank's pitch range.
+
+Create an inputs folder inside the project and place selected.wav in it. Export 44,100 Hz (44.1
+kHz), mono or stereo WAV from your audio editor or DAW. Use PCM 16-bit or 32-bit float WAV for the
+broadest compatibility. If also using accompaniment.wav, export it from the same project time range:
+both must have the exact same frame count, start time and duration. Preserve leading silence. Do not
+normalize, trim or time-shift individual stems independently. The program replaces one isolated
+stem, not an arbitrary instrument buried inside a full song.
+
+Verify the input using the environment for the chosen recognizer. For MuScriptor:
+
+"$HOME/.venvs/i334c-muscriptor/bin/python" -c "import soundfile as sf; print(sf.info('inputs/selected.wav')); print(sf.info('inputs/accompaniment.wav'))"
+
+For Basic Pitch, substitute i334b-basicpitch for i334c-muscriptor. Omit the second print if no
+accompaniment is supplied. Verify 44,100 Hz, one or two channels, and equal frame counts. The code
+enforces those constraints but cannot determine whether the audio was exported from the same musical
+time position.
+
+12. Perform the first replacement
+
+Run in Ubuntu from the project root, using the prepared user_meta_piano bank and input WAVs. Omit
+--accompaniment and its value for stem-only output. Specify a new output directory for each run.
+
+Default MuScriptor:
+
+cd .
+bash scripts/instrument_replacement/replace.sh inputs/selected.wav outputs/first_replacement --renderer cmake-build-m321a/m321a_render.exe --zones sample_banks/user_meta_piano/zones.tsv --instrument-id meta_piano --family piano --asset-provenance sample_banks/user_meta_piano/ASSET_PROVENANCE.json --accompaniment inputs/accompaniment.wav
+
+Basic Pitch + CFP alternative (only after section 10):
+
+bash scripts/instrument_replacement/replace.sh inputs/selected.wav outputs/first_basicpitch --backend basicpitch-cfp --bp-exe cmake-build-release/polyphonic_demo.exe --bp-model models/basic_pitch/nmp.onnx --renderer cmake-build-m321a/m321a_render.exe --zones sample_banks/user_meta_piano/zones.tsv --instrument-id meta_piano --family piano --asset-provenance sample_banks/user_meta_piano/ASSET_PROVENANCE.json --accompaniment inputs/accompaniment.wav
+
+Repeat --accompaniment PATH for each additional aligned, unchanged stem. Leave the automatic decay
+settings alone for the first run. Only use --confirmed-song-fade --song-reference PATH if the
+original recording has an established progressive terminal song fade; ordinary endings and silence
+do not qualify.
+
+A successful run produces the following outputs:
+
+  Output                                                      Purpose
+  ----------------------------------------------------------- ----------------------------------------------------------
+  replacement.wav                                             Corrected isolated instrument replacement
+  original_mix.wav                                            Technical original mix, if accompaniment was supplied
+  replacement_mix.wav                                         Technical transformed mix, if accompaniment was supplied
+  original_mix_listening.wav, replacement_mix_listening.wav   Common-gain listening versions
+  recognition/events.csv, recognition/report.json             Detected notes and recognition diagnostics
+  performance.json                                            Note and timing contract used by the renderer
+  amplitude_report.json, replacement_report.json              Rendering and gain diagnostics
+
+Listen to the result and compare it with the original. Check for spurious notes, timing errors or
+unnatural level changes. A successful command does not establish perfect transcription. The gain
+guard may reject a replacement requiring more than +24 dB correction; do not remove the guard to
+force output. If a run fails partway through, retain its reports for diagnosis and choose a new
+output path for the next attempt.
+
+13. Optional capabilities
+
+These are not required to complete the first replacement.
+
+Emotion evaluation (MER)
+
+In Ubuntu, create the separate environment used by scripts/run_mer_wsl.sh:
+
+python3 -m venv "$HOME/.venvs/polyphony-mer"
+"$HOME/.venvs/polyphony-mer/bin/python" -m pip install --upgrade pip
+"$HOME/.venvs/polyphony-mer/bin/python" -m pip install essentia-tensorflow numpy soundfile scipy matplotlib
+bash scripts/run_mer_wsl.sh --preflight
+bash scripts/run_mer_wsl.sh --list-classifiers
+
+If no compatible Essentia TensorFlow wheel is available for Ubuntu's Python version, install a
+supported Python interpreter in an independent environment, not by replacing Ubuntu's system Python.
+Consult https://essentia.upf.edu/installing.html and the project's
+docs/EMOTION_RUNNER_TROUBLESHOOTING.md. The actual package compatibility must be checked locally.
+The classifier IDs are essentia_deam and essentia_emomusic_vggish.
+
+After the replacement and mix have completed, an independent two-classifier comparison can be
+requested:
+
+bash scripts/run_mer_wsl.sh --reference outputs/first_replacement/original_mix.wav --candidate replacement=outputs/first_replacement/replacement_mix.wav --output outputs/first_emotion --classifier essentia_deam --classifier essentia_emomusic_vggish --ensemble none --download-models
+
+The download flag permits the project's model retrieval routines to obtain missing files. Review
+model licenses at https://essentia.upf.edu/models.html. The classifiers estimate valence
+(pleasantness) and arousal (activation); the result describes model-predicted shifts, not guaranteed
+human responses. This direct command does not invoke the advanced guarded batch controller. Use
+docs/WORKFLOWS.md for advanced processing and safeguards, and do not start multiple large model jobs
+simultaneously.
+
+Optional Demucs separation and DDSP
+
+If you have only a mixed song, optional Demucs can estimate separate tracks; the estimates may
+contain multiple instruments or audible artifacts. Author-provided aligned stems are preferable.
+Demucs is not part of the replacement command itself. The separate_stems() function in
+scripts/music_functions.py invokes the six-source model htdemucs_6s; install the corresponding
+Demucs dependencies in a separate supported WSL environment and obtain its models before using that
+API. See https://github.com/facebookresearch/demucs. A separated other track is not automatically
+one instrument.
+
+DDSP is an optional alternate synthesis research/development path and requires external Magenta
+DDSP-VST dependencies and weights. It is not required for native sample replacement. Refer to
+docs/NATIVE_SITAR.md and docs/MULTI_INSTRUMENT_DDSP.md if you specifically need it. Avoid installing
+optional toolchains just to get the first native replacement working.
+
+14. Troubleshooting
+
+  -------------------------------------------------------------------------------------------------------
+  Problem                                               What to check
+  ----------------------------------------------------- -------------------------------------------------
+  cl is not recognized                                  Open VS Developer PowerShell rather than ordinary
+                                                        PowerShell. Verify the C++ workload is installed.
+
+  CLion cannot find MSVC                                In Toolchains choose Visual Studio 2026, x64, and
+                                                        the actual installation folder; reload CMake.
+
+  CMake reports a generator or compiler mismatch        A build folder was configured for different
+                                                        tools. Reset the CMake cache or use a new build
+                                                        folder; never delete the source tree.
+
+  cmake or ninja not recognized                         Install C++ CMake tools or compatible standalone
+                                                        tools and restart the terminal.
+
+  Sampler fixture test fails                            Explicitly set Python3_EXECUTABLE to Windows
+                                                        Python, reconfigure and rebuild the sampler.
+
+  Windows .exe fails to run in Ubuntu                   Run it in Windows first; check WSL
+                                                        interoperability and any missing runtime DLL.
+
+  No such file or directory                             Check current directory, Windows/WSL path
+                                                        spelling, and quoted spaces.
+
+  Requires existing MuScriptor 0.4.0 CUDA environment   Verify the pinned package version, correct
+                                                        environment, driver, GPU and CUDA-enabled
+                                                        PyTorch.
+
+  Pinned model mismatch or                              Obtain the exact compatible model; never disable
+  Basic Pitch model hash mismatch                       checksum checks.
+
+  Unverified Basic Pitch clock or                       Build the correct integrated source; confirm the
+  Rebuild the integrated native renderer                executable version strings.
+
+  Missing sample WAV or unmapped MIDI note              Install the complete licensed bank and use
+                                                        pitches in its supported range.
+
+  Accompaniment clock mismatch                          Re-export all stems from the same start/end and
+                                                        at 44.1 kHz.
+
+  Output directory already exists                       Choose a new output name. Keep prior results
+                                                        rather than overwriting them.
+
+  Python package installation fails                     Check the active interpreter, package support and
+                                                        python -m pip check. Do not install into system
+                                                        Python with sudo.
+
+  PC becomes unstable or runs out of memory             Close other jobs, reduce build parallelism to 1,
+                                                        and run one inference job at a time.
+  -------------------------------------------------------------------------------------------------------
+
+If seeking help, include the exact command, terminal type, failing output, Windows version,
+compiler/CMake versions, WSL distribution, Python version, and model/backend choice. Remove personal
+paths or private information when appropriate; never share tokens or credentials.
+
+15. Final setup checklist
+
+-   [ ] Source folder extracted and opened in CLion.
+-   [ ] Visual Studio 2026 Community C++ workload and x64 MSVC toolchain installed.
+-   [ ] Release CMake profile configured; nine core CTest checks pass.
+-   [ ] Separate native sampler compiled; two sampler CTest checks pass.
+-   [ ] WSL 2 and Ubuntu installed; Windows renderer launches from Ubuntu.
+-   [ ] At least one recognition environment works (MuScriptor CUDA or Basic Pitch + CFP).
+-   [ ] Required model files pass checksum verification.
+-   [ ] Real instrument-bank samples and mapping available.
+-   [ ] First aligned audio replacement completes and reports are reviewed.
+-   [ ] Optional MER, Demucs or DDSP installed only if needed.
+
+For routine operation, refer to README.md; for advanced workflows, see docs/WORKFLOWS.md. Operating
+the supplied distribution requires neither Git nor changes to the C++ source.
+
+Verification scope
+
+The commands were reviewed against the end-user source archive and official vendor documentation.
+Windows 11 x64, Ubuntu 24.04, Python 3.12 and the hybrid Windows/WSL layout are recommended
+configurations, not exclusive supported versions. A fresh Windows/MSVC installation, CUDA and ONNX
+inference, external model downloads and vendor sample import remain unverified; complete the local
+checkpoints.

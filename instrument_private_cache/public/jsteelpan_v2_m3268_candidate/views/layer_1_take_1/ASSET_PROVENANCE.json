@@ -1,0 +1,243 @@
+{
+  "instrument_id": "jsteelpan_v2",
+  "limitations": "Published no-crossfade program; velocity timbre via discrete layer; no CC1 stereo width; native 200ms release with render-only natural sample tails.",
+  "loop_policy": "one_shot/no_loop",
+  "mapped_pitch_count": 24,
+  "pitch_coverage": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "pitch_max_midi": 83,
+  "pitch_min_midi": 60,
+  "preset_id": "m3268-jsteelpan-no-xfade-discrete-layers-layer1-take1",
+  "release_ms": 200,
+  "sample_count": 24,
+  "samples": [
+    {
+      "bank_wav_sha256": "66b71527c449031fa926a0f347e76452f2dd8e53108ba8aba45c6c52b93a2880",
+      "midi": 60,
+      "sample_relative_path": "samples/jsdb_060__C4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_060__C4_2-2.flac",
+      "source_sha256": "0fd2e9d43037104852cc26a6fb251118dca4ff1e88354125b4ec0a37d2b3b72f"
+    },
+    {
+      "bank_wav_sha256": "c76875d80abee59815302f95419a146aa882fa2fefe7950054ca3a0e4aa5d623",
+      "midi": 61,
+      "sample_relative_path": "samples/jsdb_061_Db4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_061_Db4_2-2.flac",
+      "source_sha256": "7e349162154a6533913cc4a44bc8977d2d1a6d1a02fb6f331cec263131eff7be"
+    },
+    {
+      "bank_wav_sha256": "a7ff6b5f73e5ce11b8712fcdf893252e3b566ef6803bb6e138634821e403273f",
+      "midi": 62,
+      "sample_relative_path": "samples/jsdb_062__D4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_062__D4_2-2.flac",
+      "source_sha256": "0bb00fe7257de7ec081ac0d0f17bb190fb346c3a54af8bdb0900ade3db9d9da1"
+    },
+    {
+      "bank_wav_sha256": "962c82a3b7accf20b82d95ab596d20a14062b15740aa7b971212cf3c42ed165a",
+      "midi": 63,
+      "sample_relative_path": "samples/jsdb_063_Eb4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_063_Eb4_2-2.flac",
+      "source_sha256": "9a0c6df72f42625bdfae082be0b13858d59213bdeee759e4d20e676587ebe82a"
+    },
+    {
+      "bank_wav_sha256": "48c9d7a9fd0b3be3b4962509a13b146d2ec2093ed8d06686003c80963d706a23",
+      "midi": 64,
+      "sample_relative_path": "samples/jsdb_064__E4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_064__E4_2-2.flac",
+      "source_sha256": "a9e0eb52ddb5815711b185bd5aa829220dbcfbe11162a6aba3b0ee04ec8ded89"
+    },
+    {
+      "bank_wav_sha256": "042c8a14feba6d2a7fcd8e2f7fb0104ff6d7fb84b5e637a5555a951c4efa0843",
+      "midi": 65,
+      "sample_relative_path": "samples/jsdb_065__F4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_065__F4_2-2.flac",
+      "source_sha256": "15ac475fbe7b934aaeb1f0a0c8a6525c1043bf72d83d322dc81eef636df92c59"
+    },
+    {
+      "bank_wav_sha256": "94be29343c3b978281ba29e534e65861fde3df1a0ec37d4cdb89754fa60e593a",
+      "midi": 66,
+      "sample_relative_path": "samples/jsdb_066_Gb4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_066_Gb4_2-2.flac",
+      "source_sha256": "2e78204ff72abd635dc5c8b23bf12be233322de8c7b56dfbcd3253453a7214d0"
+    },
+    {
+      "bank_wav_sha256": "ca11fcb0351199f2d1ceeb7157c5d3e518a8318ff4d28273d500e8233dc85095",
+      "midi": 67,
+      "sample_relative_path": "samples/jsdb_067__G4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_067__G4_2-2.flac",
+      "source_sha256": "86b88423c90d0bde4ec875c37feb6f6637e9b4b73b923eb4f2296ec77bc6d843"
+    },
+    {
+      "bank_wav_sha256": "a47d9b674b7f33265f5582dbb2f7196516454aa96f819ee106efe4ca1e7799c6",
+      "midi": 68,
+      "sample_relative_path": "samples/jsdb_068_Ab4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_068_Ab4_2-2.flac",
+      "source_sha256": "74062799b1624cdf406da0130c1df4ef1b53d2dc677d3bfbbdaca887a2c54e7f"
+    },
+    {
+      "bank_wav_sha256": "77505f37f5424c863b1c43cea6182e2b02e05d8c5fc0c21553ae80ecd6c8abb9",
+      "midi": 69,
+      "sample_relative_path": "samples/jsdb_069__A4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_069__A4_2-2.flac",
+      "source_sha256": "1faadbd4dd27c535d1dfb05e39305a4c73ead5ffb3cd0e1908e1e5edfeec9193"
+    },
+    {
+      "bank_wav_sha256": "59963ddada06b3468141bb3c71236d2f8e5fd866a1332a9b200a4455ab8b448c",
+      "midi": 70,
+      "sample_relative_path": "samples/jsdb_070_Bb4_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_070_Bb4_2-2.flac",
+      "source_sha256": "c8c6688487cab8d95fd620139e1d5ef243f0fc1068e0c78171f856663f5ad5f1"
+    },
+    {
+      "bank_wav_sha256": "31b8d2f316d195728f594c7749ba00001edef7bc97e806693a9170c13b82396b",
+      "midi": 71,
+      "sample_relative_path": "samples/jsdb_071__B4_2-3.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "jsdb_071__B4_2-3.flac",
+      "source_sha256": "d17e5d29106b40364e34d874f4eaa37d4c364198ab636c85625a8349c6353b05"
+    },
+    {
+      "bank_wav_sha256": "7c73b8959150eeceb7e15a5e09f5c99719cdb586cfb662db98d99753fa4091b2",
+      "midi": 72,
+      "sample_relative_path": "samples/SteelDrum_072__C5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_072__C5_2-2.flac",
+      "source_sha256": "5fed8d67745e51f96bd528424f9de033bee9e215dceac6851fa7c124817250fe"
+    },
+    {
+      "bank_wav_sha256": "a388b6785bb9df86a8d8c6d3f882fd9c59f16449386a796954fefb3face227bd",
+      "midi": 73,
+      "sample_relative_path": "samples/SteelDrum_073_Db5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_073_Db5_2-2.flac",
+      "source_sha256": "de3e504afd98e577d1adc13e9b80760e27446a6ace27d672f897a8d406249c47"
+    },
+    {
+      "bank_wav_sha256": "2907730ee3d272ed945802a164286892ee1d308f1bdce0ba6285334842c2f60d",
+      "midi": 74,
+      "sample_relative_path": "samples/SteelDrum_074__D5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_074__D5_2-2.flac",
+      "source_sha256": "79f15476d7309353e9f80abdde267345498f20af17c7d2877547fc522b6dcee0"
+    },
+    {
+      "bank_wav_sha256": "1dc860d1c6b8edb34d69c29823074b66107c0044dae4ab3b142b20b11e47d723",
+      "midi": 75,
+      "sample_relative_path": "samples/SteelDrum_075_Eb5_2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_075_Eb5_2.flac",
+      "source_sha256": "862e23c304c5d8d26de63d765e79514559d26493c334103ed75c7c9a0e218b54"
+    },
+    {
+      "bank_wav_sha256": "d191b4883cbdb4c93cb318192ec9630268ad673f33db5a1de2b1208885b8cf7f",
+      "midi": 76,
+      "sample_relative_path": "samples/SteelDrum_076__E5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_076__E5_2-2.flac",
+      "source_sha256": "1443a530d114bf4d91d9267c939eee49ae24545e8befba63aa987d80ca852fc5"
+    },
+    {
+      "bank_wav_sha256": "3a3deb17ea206ef4ee786338f7ca5b31b4f5ef7e08caf2cfb32717550423d3ae",
+      "midi": 77,
+      "sample_relative_path": "samples/SteelDrum_077__F5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_077__F5_2-2.flac",
+      "source_sha256": "52fd443e468f2149110ba697b16aebbd5e1057b1223668708cdc4f68c293e89f"
+    },
+    {
+      "bank_wav_sha256": "a01b04b8683165442413ffda7f9c370a560447afb394bc18afd548d197615c16",
+      "midi": 78,
+      "sample_relative_path": "samples/SteelDrum_078_Gb5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_078_Gb5_2-2.flac",
+      "source_sha256": "1883a238b9d292c3e8223b22e37a152007d3940be73afd1b4cf3e8b9b90cbe24"
+    },
+    {
+      "bank_wav_sha256": "7d3a2174603a924258b25f03d815b7dfb33e887d11099f4c47bb5df451a9764b",
+      "midi": 79,
+      "sample_relative_path": "samples/SteelDrum_079__G5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_079__G5_2-2.flac",
+      "source_sha256": "2b5de2353c29525670f15e0eb55fbc16d5544e7ca955a43c158d4cd36049fa4b"
+    },
+    {
+      "bank_wav_sha256": "89fecc2613c6565f28697db810a9e1c2175f53282639bc5cc5f9385cbccaa062",
+      "midi": 80,
+      "sample_relative_path": "samples/SteelDrum_080_Ab5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_080_Ab5_2-2.flac",
+      "source_sha256": "d8b746bdc929b477d28400d2cf3d5f6a67ec6a42147944fd63eff9bd44d0f914"
+    },
+    {
+      "bank_wav_sha256": "c87a5045237c2aac30160361bc66affffc45239da56de28fa0b0f060ad8346f6",
+      "midi": 81,
+      "sample_relative_path": "samples/SteelDrum_081__A5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_081__A5_2-2.flac",
+      "source_sha256": "bf2e7b0d86e6ea64ba96bba5abf9b3d0c02eb55a0c0e07cc9f709964e1fafda7"
+    },
+    {
+      "bank_wav_sha256": "20339a5e38a37628f8beb71da9819464c8269fb313d6adfaf0ba77cee2bd21d6",
+      "midi": 82,
+      "sample_relative_path": "samples/SteelDrum_082_Bb5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_082_Bb5_2-2.flac",
+      "source_sha256": "e0a2b6ed1c6faf8bc548986bb811520503911564d3a19036baa6c264a85d69d4"
+    },
+    {
+      "bank_wav_sha256": "9c9097b8dea1c863410a5183bcaa8df92adc58e17bcf901feeb48df1f0749986",
+      "midi": 83,
+      "sample_relative_path": "samples/SteelDrum_083__B5_2-2.wav",
+      "selected_take_ordinal": 1,
+      "source_flac": "SteelDrum_083__B5_2-2.flac",
+      "source_sha256": "70e4d982b4c7a320cbf3ee595bd9106239f84f81ac60acce14d36fd34e34225a"
+    }
+  ],
+  "schema": "music.sample-bank/1",
+  "source_license_claim": "Unlicense",
+  "source_lock_sha256": "0956ad93b79591d1f941920f02736e88c475004706ed94c0c4c712628cb186a3",
+  "source_sfz_sha256": "ca3ebc7f72e171bc6fa7e48d3a9393d51381db0d6f6e86938001cdc930007888",
+  "status": "CANDIDATE_NATIVE_RENDER_PENDING",
+  "take_ordinal": 1,
+  "velocity_layer": 1,
+  "velocity_range": [
+    41,
+    64
+  ],
+  "zones_sha256": "e42f5d8b19d1ed3403af3daa6a13c695c66eb2d488cdc34d19eea451fa3d5364"
+}

@@ -1,0 +1,87 @@
+STEM PREPARATION AND REINTEGRATION
+
+Run from the project root in WSL using the MER interpreter.
+
+1. Verify dependencies and models.
+
+   "$HOME/.venvs/polyphony-mer/bin/python" scripts/application.py doctor
+
+2. Prepare a composition with supplied stems.
+
+   out="outputs/route_$(date +%Y%m%d_%H%M%S)"
+   "$HOME/.venvs/polyphony-mer/bin/python" scripts/application.py prepare "Song.wav" "$out"
+
+   The primary argument is an exact path relative to audio_input, not an
+   absolute path. Use --input-root to select another input tree, including
+   a staged research dataset. The output directory must be new and outside
+   the input tree. The original mix is evaluated before separation.
+
+   For root mixes without stems, prepare invokes the existing six-source
+   htdemucs_6s model with float output, rescale clipping policy, zero shifts,
+   CPU and a 3600-second subprocess timeout by default. Override the
+   interpreter with --demucs-python, device with --demucs-device cuda,
+   and timeout with --demucs-timeout. The default Demucs interpreter path
+   is ~/.venvs/polyphony-demucs/bin/python; adjust it if needed. Install
+   Demucs and its weights separately. MER continues to use the configured
+   guarded CPU execution. Demucs does not use the MER memory guard.
+
+   Declared solo works use single_instrument_song/<filename>. No separation
+   or source-sum control is performed for this route.
+
+   Supplied stems take precedence; invalid associations and orphan stems
+   require review. The route manifest records source hashes and source IDs.
+   Source sums are written as native-rate float64 WAV at unity gain. For
+   Demucs, the source sum is evaluated with both classifiers and its shift
+   relative to the original is reported. Supplied-stem sums are available
+   as technical references but are not separately classified in this stage.
+
+3. Select a verified isolated instrument source.
+
+   "$HOME/.venvs/polyphony-mer/bin/python" scripts/application.py select "$out/route.json" "stems/Song - Piano.wav" "$out/selected" --confirm-isolated --confirm-stem-set
+
+   Use an exact ID from route.json. For Demucs, IDs are bass, drums, guitar,
+   other, piano and vocals. These names do not establish isolation. Confirm
+   isolation only after checking the source. --confirm-stem-set is required
+   for supplied stems only. Solo IDs are the primary relative paths.
+
+   The selection produces a separate 44.1 kHz recognition copy without gain
+   normalization or intentional trimming. Exact leading and trailing zeros
+   are retained on resampled copies; the original stem is never modified.
+
+4. Render a replacement using the existing replacement interface, passing
+   recognition_source.wav as the source and omitting --accompaniment. Use
+   the existing bank, renderer and recognition configuration. The current
+   A2.4 controller does not yet invoke the recognizer or renderer itself.
+
+5. Reintegrate a generated replacement.
+
+   "$HOME/.venvs/polyphony-mer/bin/python" scripts/application.py reintegrate "$out/selected/selection.json" "outputs/render/replacement.wav" "$out/reintegrated"
+
+   Only the generated replacement is resampled or channel-mapped when
+   required. All sources contribute from sample zero; shorter sources end
+   naturally and are implicitly zero-padded. The output retains the longest
+   source or generated timeline. A mono source contributes identically to
+   both channels of a stereo sum. Stereo-to-mono adaptation, when required,
+   applies only to the generated replacement. Mixed source sample rates
+   are blocked rather than resampling accompaniment. No shared gain,
+   normalization, limiting, or clipping is applied to the technical mix.
+   Float64 WAV values above full scale are retained and flagged; prepare a
+   separate listening export later if necessary. Solo routes reference the
+   existing generated audio directly, without producing an extra mix.
+
+   The selection and route fingerprints are checked before mixing. Original
+   source and accompaniment hashes are checked again after mixing. The
+   replacement file is externally supplied at this stage; its connection
+   to the synthesis performance is not yet authenticated by A2.4.
+
+   Transformed MER evaluation and automatic recognition/rendering are A3.
+   The old standalone replace command retains its original fixed-clock
+   mixing behavior; omit its accompaniment option when using this workflow.
+
+6. Tests
+
+   "$HOME/.venvs/polyphony-mer/bin/python" -m unittest discover -s tests -p 'test_stem_workflow.py' -v
+
+   The route and mixer tests use real generated WAV fixtures and mocked
+   emotion and separation calls. Live MER, Demucs inference, Windows builds,
+   and the actual research audio are verified locally.

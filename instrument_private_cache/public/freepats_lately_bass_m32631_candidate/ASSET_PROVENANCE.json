@@ -1,0 +1,62 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "freepats_lately_bass",
+  "preset_id": "m3263-synth_bass-simple-sfz",
+  "zones_sha256": "9118ab26f69b5ee5d31f2a470a8191e233be56351607eff39b6df60fee7ce15e",
+  "samples": [
+    {
+      "sample_relative_path": "samples/samples/C1.wav",
+      "bank_wav_sha256": "ef99f83534497474e1d82ec161991c1da26529c45ff46961486a6e3916ae1849"
+    },
+    {
+      "sample_relative_path": "samples/samples/F#1.wav",
+      "bank_wav_sha256": "444ca003b0214997458688a4f0b14661597c4caf555c75ae1f1105e26eaf240f"
+    },
+    {
+      "sample_relative_path": "samples/samples/C2.wav",
+      "bank_wav_sha256": "ebc2e4c949824aec450ffe3164ad9ca93c4291c7d813a652c0b008e915a51e9b"
+    },
+    {
+      "sample_relative_path": "samples/samples/F#2.wav",
+      "bank_wav_sha256": "5393473efb1fdee9b3390a8d406c72ce2ae5b78e5ba5649c1a4fc0e2fe3a3f05"
+    },
+    {
+      "sample_relative_path": "samples/samples/C3.wav",
+      "bank_wav_sha256": "99b2f53a4042ab46f8700065dc7fe29373a3480fe73fe3b7dbb46a5a2df52632"
+    },
+    {
+      "sample_relative_path": "samples/samples/F#3.wav",
+      "bank_wav_sha256": "b58f8acda0f23498e1e7699b4c2ee9ba88239d51b76684b4b54edd0c70e4d73b"
+    },
+    {
+      "sample_relative_path": "samples/samples/C4.wav",
+      "bank_wav_sha256": "a94b4d7f70ee16a5bac9109d9191f98e424b266e5db100c860f91416a7157f78"
+    },
+    {
+      "sample_relative_path": "samples/samples/F#4.wav",
+      "bank_wav_sha256": "57c49d0beedaf81ec13928ea98071d5f4253234d7054bc5c3f40c536a1ba1247"
+    },
+    {
+      "sample_relative_path": "samples/samples/C5.wav",
+      "bank_wav_sha256": "18a1fe760c62cd4bcacea4938d6986a5c61737180045fef53da5ea99448b837d"
+    },
+    {
+      "sample_relative_path": "samples/samples/F#5.wav",
+      "bank_wav_sha256": "6a42d104afc0739929868ff08aac7776490407761049355bc54773007660e0b2"
+    },
+    {
+      "sample_relative_path": "samples/samples/C6.wav",
+      "bank_wav_sha256": "6658f6eeb2c7251739845fcf1d39d9ee8ae4fbc4feb552c3f430c0997b7d3bd9"
+    }
+  ],
+  "source_sfz": "instrument_incoming/public/unpacked/freepats_lately_bass/LatelyBass 20240409.sfz",
+  "source_sfz_sha256": "480086985cad0a601a411dd8bd8fba86e75e42b966448b58bafa50f0cf377dcb",
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "matched_historical_native_asset_sha256",
+  "historical_native_asset_sha256": "d09189bdf174d0fa1f1a02bcbc5a8659fb36aa492148aff34a98ef89dda9781a",
+  "historical_provenance_sha256": "ab6a2cb5887a400c2c7428f0ab7d60586d92aff9fc25219a982430ff9d37ef89",
+  "historical_smoke_report_sha256": "5c0e07b2f278a10357988953e766091721b5f2e97a4d1838402e8a3f526d16ec",
+  "provenance_reconstructed": true,
+  "reconstruction_note": "Reconstructed from local bytes matching the historical native combined asset digest; not the original provenance document.",
+  "reconstructed_at": "2026-11-28T01:49:50.717264+00:00"
+}

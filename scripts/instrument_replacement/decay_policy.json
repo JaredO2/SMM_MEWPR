@@ -1,0 +1,72 @@
+{
+  "status": "active replacement workflow defaults",
+  "default_policy": "legacy_for_uncharacterized_or_looped_banks",
+  "profiles": {
+    "marimba": {
+      "default": "natural_decay",
+      "optional": [
+        "minimum_ring",
+        "damper_proxy"
+      ],
+      "minimum_ring_ms": 1200
+    },
+    "vibraphone": {
+      "default": "natural_decay",
+      "status": "spectral characterization, bank-specific listening still required",
+      "minimum_ring_ms": 1600
+    },
+    "nylon_guitar": {
+      "default": "natural_decay",
+      "optional": [
+        "minimum_ring",
+        "damper_proxy"
+      ]
+    },
+    "steel_guitar": {
+      "default": "natural_decay",
+      "optional": [
+        "minimum_ring",
+        "damper_proxy"
+      ]
+    },
+    "handpan": {
+      "default": "natural_decay",
+      "optional": [
+        "minimum_ring",
+        "damper_proxy",
+        "approved_reverb"
+      ]
+    },
+    "steelpan": {
+      "default": "natural_decay",
+      "optional": [
+        "minimum_ring",
+        "damper_proxy"
+      ]
+    },
+    "piano": {
+      "default": "damper_proxy",
+      "optional": [
+        "natural_decay",
+        "minimum_ring"
+      ],
+      "minimum_ring_ms": 1200,
+      "status": "Expert listening accepted 500 ms note-off damper release after corrected two-loop Projectile pilot",
+      "default_release_ms": 500
+    }
+  },
+  "mode_contract": {
+    "legacy": "5 arguments; historical note-window fade",
+    "natural_decay": "native natural_decay, minimum_ms 0",
+    "damper_proxy": "native minimum_ring, minimum_ms 0; release after musical note-off; not physical damper",
+    "minimum_ring": "native minimum_ring, explicit per-bank floor; zone release"
+  },
+  "strict_pitch_coverage": true,
+  "reverb_default": false,
+  "terminal_tail": {
+    "threshold_dbfs": -55,
+    "window_ms": 50,
+    "fade_ms": 10,
+    "metric": "maximum per-channel RMS; last above-threshold window; protected original timeline"
+  }
+}

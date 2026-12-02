@@ -1,0 +1,84 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "vcsl_pipe_organ_quiet_pedal_fixed_v1",
+  "preset_id": "fixed-pipe_organ_quiet_pedal",
+  "zones_sha256": "cb289ed97271b8eec9e871957ba00b633641725463c0cc6985d3cbdbb6c32813",
+  "samples": [
+    {
+      "sample_relative_path": "samples/7aa89e427c2c244c_NT5_PedalQuiet_C1_rr1.wav",
+      "bank_wav_sha256": "7aa89e427c2c244c8ff1f51f72941e602b7eeb704ba4d2c99a61438ae029397e",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/2a9ea128eb632baa_NT5_PedalQuiet_D#1_rr1.wav",
+      "bank_wav_sha256": "2a9ea128eb632baa1b221206b2f38f9d7b1f440566dea52fdb0ace1919a04305",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/35000e5f4f69a006_NT5_PedalQuiet_F#1_rr1.wav",
+      "bank_wav_sha256": "35000e5f4f69a0069cd210c773021605ac6f2d359bc95d55ea89baf04268d04c",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/6303958222ebe6cc_NT5_PedalQuiet_A1_rr1.wav",
+      "bank_wav_sha256": "6303958222ebe6cc1213932973893e8b7ea10c9d5dcbe1e72e1534caa7a0589b",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_A1_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/7451685a5038c3d3_NT5_PedalQuiet_C2_rr1.wav",
+      "bank_wav_sha256": "7451685a5038c3d326acf2b9ba0854aafec74a779d40055b24c125ee06154bdb",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/04dfefa91b7d4f13_NT5_PedalQuiet_D#2_rr1.wav",
+      "bank_wav_sha256": "04dfefa91b7d4f13c608efae47b5e043292ad76422d66fffb5e36f0b99596a06",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ec3f6042d0c0eeb5_NT5_PedalQuiet_F#2_rr1.wav",
+      "bank_wav_sha256": "ec3f6042d0c0eeb5fd4ed75ee1b07f8c2921adbb4fc92c13ad8cecd9978f449f",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ec6e0b5e13b97287_NT5_PedalQuiet_A2_rr1.wav",
+      "bank_wav_sha256": "ec6e0b5e13b972878afa4adbecd5419431c6377e6f82dfb257597cc489a423e5",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_A2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/09f7092387cf1b3b_NT5_PedalQuiet_C3_rr1.wav",
+      "bank_wav_sha256": "09f7092387cf1b3b5c1e4a7f42be183c695be6aa7c3945cdadb8236d1d799646",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/aacb57ca1d9b871b_NT5_PedalQuiet_D#3_rr1.wav",
+      "bank_wav_sha256": "aacb57ca1d9b871b2afc99809e5b2c9b1f1daad9cc04b2be226153338eacd067",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#3_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/8ed39f30865f8f93_NT5_PedalQuiet_F#3_rr1.wav",
+      "bank_wav_sha256": "8ed39f30865f8f93775d420227919293fb449743d733b057a86bcfcd7003ec19",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#3_rr1.wav"
+    }
+  ],
+  "source_sfz_sha256": "1983651f838e93bc9838b0bb4e4ad2739590078decd99717de2aa0a411fe8bd9",
+  "source_sfz": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ - Quiet Pedal.sfz",
+  "source_sample_sha256": {
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C1_rr1.wav": "7aa89e427c2c244c8ff1f51f72941e602b7eeb704ba4d2c99a61438ae029397e",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#1_rr1.wav": "2a9ea128eb632baa1b221206b2f38f9d7b1f440566dea52fdb0ace1919a04305",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#1_rr1.wav": "35000e5f4f69a0069cd210c773021605ac6f2d359bc95d55ea89baf04268d04c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_A1_rr1.wav": "6303958222ebe6cc1213932973893e8b7ea10c9d5dcbe1e72e1534caa7a0589b",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C2_rr1.wav": "7451685a5038c3d326acf2b9ba0854aafec74a779d40055b24c125ee06154bdb",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#2_rr1.wav": "04dfefa91b7d4f13c608efae47b5e043292ad76422d66fffb5e36f0b99596a06",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#2_rr1.wav": "ec3f6042d0c0eeb5fd4ed75ee1b07f8c2921adbb4fc92c13ad8cecd9978f449f",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_A2_rr1.wav": "ec6e0b5e13b972878afa4adbecd5419431c6377e6f82dfb257597cc489a423e5",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_C3_rr1.wav": "09f7092387cf1b3b5c1e4a7f42be183c695be6aa7c3945cdadb8236d1d799646",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_D#3_rr1.wav": "aacb57ca1d9b871b2afc99809e5b2c9b1f1daad9cc04b2be226153338eacd067",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet Pedal/NT5_PedalQuiet_F#3_rr1.wav": "8ed39f30865f8f93775d420227919293fb449743d733b057a86bcfcd7003ec19"
+  },
+  "max_sample_shift_semitones": 2,
+  "mapping_policy": "center",
+  "release_ms": 600,
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "not_performed",
+  "sfz_envelope_equivalent": false
+}

@@ -1,0 +1,979 @@
+{
+  "assets": {
+    "marimba/03d30ac797094ea24e2cc1ee.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "bb25b8925c4a9e84804e99b72d1e16b718daba7be7ec3bcb05ed3f8d32f0616c",
+      "derived_sha256": "f98ea1bd715aee0091ec8eaf61c9fc3c96440f403e9d32ec33f194fb70d9938c",
+      "frames": 62275,
+      "offset_frames": 0,
+      "sfz_volume_db": 56.766884,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_soft_01.wav",
+      "source_sha256": "f98ea1bd715aee0091ec8eaf61c9fc3c96440f403e9d32ec33f194fb70d9938c"
+    },
+    "marimba/062497b106a25a0c7a1686a1.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "d998dd5eaf9dc32808e8b47c64b1325fb0f14074afe9c9841c9df4e9f68534a8",
+      "derived_sha256": "f897fa5c3833ca5a135f759f2f898d36d96ad3d615d581b8b949ffaf1dfbb7e6",
+      "frames": 109113,
+      "offset_frames": 87,
+      "sfz_volume_db": 24.361622,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+      "source_sha256": "3e88c006eef05e8f7891f8f6027042006199a4ec3b53a0ad7308f9782a52d4df"
+    },
+    "marimba/10afdf5f3b943d3da2d168f3.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "e49b89dc5f97199e47f93b1980582a573d86cf7114f5dbd84b4deadca24e608c",
+      "derived_sha256": "3fbc491a8b792e5d8f90efffe79e8ba02db27cc42f39791075704378dc5cdeb3",
+      "frames": 115722,
+      "offset_frames": 13,
+      "sfz_volume_db": 10.981782,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav",
+      "source_sha256": "d04aed26222822d14435fa61b88cdcce95606a5e94bb5e7167d266875343a39c"
+    },
+    "marimba/20e820b5786e2bd1ecea14b5.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "e609efa9a58ce4e446663183406e692451ef189659dea6cd120d4ad4f3a368bc",
+      "derived_sha256": "fe56723cf51ee74a1cdefd9eeb20ea73cb2fe9c78c668b33327f2c5de4d9ebd9",
+      "frames": 234274,
+      "offset_frames": 151,
+      "sfz_volume_db": 39.271583,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_soft_01.wav",
+      "source_sha256": "10e4a47853920c93423fd72f224e46bf1bce60319d5e7ae501d1b8431ec7d78a"
+    },
+    "marimba/28efba6460249d3905e3f3dd.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "0653ca8a9b44bf31d21e4eccf7669b4a890b3beb3ba260a64076f7f3ac8d6d86",
+      "derived_sha256": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193",
+      "frames": 162058,
+      "offset_frames": 0,
+      "sfz_volume_db": 19.5705,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+      "source_sha256": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193"
+    },
+    "marimba/3642eff9e793a6c38c9acdfa.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "55af0fa24347052cca252f3e58df3b0b1b5ad274ccad90550df10ff2f4313b4d",
+      "derived_sha256": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89",
+      "frames": 78683,
+      "offset_frames": 0,
+      "sfz_volume_db": 18.808448,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav",
+      "source_sha256": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89"
+    },
+    "marimba/4306134be6484d8d096a7135.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "73b86dce4b06511040d7913a66aed5c2fec9d7b2f875772052912f0043cfe699",
+      "derived_sha256": "61a78584dc6dcd473182874b971edff657a4b450e0fa8cbcdf661f070f1290e8",
+      "frames": 152448,
+      "offset_frames": 119,
+      "sfz_volume_db": 36.835571,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_soft_01.wav",
+      "source_sha256": "4d03d005166e8b366e6a983b7a4a89e0847e1d58a6d34dda35ddf74289cace94"
+    },
+    "marimba/43073783f5120daf8705676f.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "e1b58c50971a18c0efc8ff26fd91ca6e5148fd500c9d6283dd0e675fa039428f",
+      "derived_sha256": "4c783cf500f7d575f9137e24c7f2cf3263ac34c7dbc0f8e65a1407cd918e6c4e",
+      "frames": 249149,
+      "offset_frames": 113,
+      "sfz_volume_db": 27.82766,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+      "source_sha256": "4d0ffc47858d0c4545191eef3240d470c40df1c090841c0fb2ae2f47900794ee"
+    },
+    "marimba/441392eca53fe93253ce5242.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "54bb3802b49c0d7efd59d8ddd32905c0c4712ad1569b7568cadd8610fa4d1d24",
+      "derived_sha256": "430da3d4f0a323838b7495d9cc5a98bc3829e2f11be11335af526a48ea88b8e6",
+      "frames": 94480,
+      "offset_frames": 0,
+      "sfz_volume_db": 37.067757,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav",
+      "source_sha256": "430da3d4f0a323838b7495d9cc5a98bc3829e2f11be11335af526a48ea88b8e6"
+    },
+    "marimba/54e53be13ad54ff34ebf8d38.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "644c941d98b43cf26bf50bff25b151f81e26bcd38e42b2f8ebc72ad4d76aaa7e",
+      "derived_sha256": "3e99fd57ef375b9b77934e92ea285c119f54373c46b921c04c5e23437001441b",
+      "frames": 242426,
+      "offset_frames": 112,
+      "sfz_volume_db": 31.390224,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_soft_01.wav",
+      "source_sha256": "6eb7ccf5fa10b1bdaf10f0cc7a50d8c42ef086636a9e88c6527fb3af58e5ee1f"
+    },
+    "marimba/5e1a4bbac0ed47df5d87ae3a.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "f0017037b5569a5533028317e723d78bf2c4274d344d9cea94fc5a9274cf7beb",
+      "derived_sha256": "7b6ff00a78022747980d6f412c5f117ec539219fe2e4b0a5a381de551420477d",
+      "frames": 283069,
+      "offset_frames": 121,
+      "sfz_volume_db": 39.603034,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_soft_01.wav",
+      "source_sha256": "bb41b6fce6b5cf73086480754f83a4b33ae61a7e6f19c7e7ee3b01d0171e7f63"
+    },
+    "marimba/63bd32a9fa53d94b37aeb5d3.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "5379556c72229fdcbc44a4c1e02d53cc8928e9567c2571fa89b6f9a33f162ce7",
+      "derived_sha256": "a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86",
+      "frames": 91877,
+      "offset_frames": 0,
+      "sfz_volume_db": 20.664081,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav",
+      "source_sha256": "a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86"
+    },
+    "marimba/7b7cce615964b002007b8728.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "cea23d0f8066c3eba8972597f2d198234bbacfeffce144e9b114f36607bdb897",
+      "derived_sha256": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4",
+      "frames": 171208,
+      "offset_frames": 0,
+      "sfz_volume_db": 23.636466,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav",
+      "source_sha256": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4"
+    },
+    "marimba/93e102bdbe0687ae6dc4d63e.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "6f059149ec45082492c22fc4e936f56203d42cca7f0a97486cbc3393f69c56b1",
+      "derived_sha256": "988d318a3c4acf067b3f82ff396769839d381ed2c80b70f9b5034172be7e9064",
+      "frames": 169362,
+      "offset_frames": 58,
+      "sfz_volume_db": 14.991565,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+      "source_sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8"
+    },
+    "marimba/953d04e31e759fc18c899b11.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "7f730c24c8eff99ea1482631eea63a4831f3a476daeb2333e1228e334c897909",
+      "derived_sha256": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2",
+      "frames": 75300,
+      "offset_frames": 0,
+      "sfz_volume_db": 39.395381,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav",
+      "source_sha256": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2"
+    },
+    "marimba/9eccf65fb9a483ddd658e847.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "4a11a7e406dd0a7e4b345cf2fcc28212f136d5598c29e1a8414a014d7109af81",
+      "derived_sha256": "afaa8d3efcbdf13281e533a041e15c094c80d9d71d2c483243729fa49dfb8fe9",
+      "frames": 72262,
+      "offset_frames": 31,
+      "sfz_volume_db": 23.379722,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav",
+      "source_sha256": "d676b76e3850d85333c85b1fc77d20f4524ff2e9e6f03551f52c5b22fbe8ab30"
+    },
+    "marimba/a6d130692bc39ea749b15327.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "031e529fbd20d864410e8c3d1aed658c346b0a247f6b23290a0e9693ba9846ff",
+      "derived_sha256": "361ad3c7edf729623978d071269fca035a111fab709a7001ba12505341a2d132",
+      "frames": 264231,
+      "offset_frames": 58,
+      "sfz_volume_db": 19.247664,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav",
+      "source_sha256": "a329138008daae1c03652822d7079c0e1e9941071b8c22195e1985f0c685fdeb"
+    },
+    "marimba/b205c8331400b2abe46a3f39.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "0f4439f07d3b0b3364e4013d9c6dc99795a092074b2299dc2c72566e5cdca1d7",
+      "derived_sha256": "06017be40927f1f730339a516be0b7eec4ab3702e296a824d2df5fa4d742c89e",
+      "frames": 96655,
+      "offset_frames": 48,
+      "sfz_volume_db": 28.135008,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav",
+      "source_sha256": "278e738d8214cdc192e63c3350b1e464a72c86dc135ddf0c5ce035569be66c71"
+    },
+    "marimba/b74dbb2ea697f13825b5ba8b.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "39fff9bd55b3c367bd24469fedb20c0277734f138f7c87f024223a0b4ea75503",
+      "derived_sha256": "0de24589c55918229c12392e356a05f46644a3726f3cdf57c916f769fa02cb5d",
+      "frames": 264899,
+      "offset_frames": 73,
+      "sfz_volume_db": 14.853747,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+      "source_sha256": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843"
+    },
+    "marimba/b79de998e6cb99fc0f6adae8.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "f587177b712344fbaa7ce0eaf1700fc0a9a4c466c2e02de0487658be145e68e9",
+      "derived_sha256": "04bf94c39e6545e83b4240fe3ed61bc0219b06fa873f753491c7951aa4fd7277",
+      "frames": 282836,
+      "offset_frames": 57,
+      "sfz_volume_db": 37.213197,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_soft_01.wav",
+      "source_sha256": "5fd3c75ab7eafebc24a693793e2c4404922dfad37d8dd9bf80e8ca483500ed80"
+    },
+    "marimba/b7ebf44fd1bc50091d892311.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "65c12a87b64cd6a39e7e8efec926318b456558107f6aeda6b090101560e63027",
+      "derived_sha256": "65385151597e79a2a47b7ba682264a9be8b8ccc199e7b5240e135754496f3e8f",
+      "frames": 132645,
+      "offset_frames": 22,
+      "sfz_volume_db": 34.436551,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_soft_01.wav",
+      "source_sha256": "eadaeb8bd491b3161197478119be60771e0e1d8620d4848e39595976f9c9c998"
+    },
+    "marimba/b803fd12fcceb26b35c37d7e.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "b90bd59e2e9404ef54e7cd531a76e83cc261aa56992bad836b7f351361069955",
+      "derived_sha256": "55d5793308bb10feaf3c1e341c0e4e4dbf8ce7fbea805e118b55177389ec3a09",
+      "frames": 110590,
+      "offset_frames": 0,
+      "sfz_volume_db": 49.199775,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_soft_01.wav",
+      "source_sha256": "55d5793308bb10feaf3c1e341c0e4e4dbf8ce7fbea805e118b55177389ec3a09"
+    },
+    "marimba/b897b2cd07d95fb614a99821.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "cac70f38638de9ee152da88ab04ae3eab8a79f6ffccdbe9389ce9822b7b3c075",
+      "derived_sha256": "1c85af7ff822a9fa24ed4c1704afedc968e29c38da579fa53a0c148730b4053c",
+      "frames": 230296,
+      "offset_frames": 184,
+      "sfz_volume_db": 25.917888,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+      "source_sha256": "a493b31ac2e588ed961c522a66b790acc584b59a08918bd7193d6e6fa8df4756"
+    },
+    "marimba/bef012dee5b4e8156f3db1a8.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "0a8b568a07e295941ecc3af408e7e217d111ef7401cba5d1a11795e5edf64a75",
+      "derived_sha256": "80c46329e7c15f415b51886c58a37a1bf04048b7d4b73da581323ded2040846e",
+      "frames": 309200,
+      "offset_frames": 34,
+      "sfz_volume_db": 17.435073,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+      "source_sha256": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d"
+    },
+    "marimba/c438a0ddf650052fccdc8fb0.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "b374d29531fad8797652570813c94522192581f1ed1e8ce1ac86265ec4e90110",
+      "derived_sha256": "9c037096ff12f267abf78311079de8815fbfef3e06addaf2212ef5ed4ab07fd8",
+      "frames": 82035,
+      "offset_frames": 58,
+      "sfz_volume_db": 39.827554,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_soft_01.wav",
+      "source_sha256": "278f5123442162e7946fa68a48ed650e3838b1ddcd3e2173d3ea69f30079c534"
+    },
+    "marimba/d818b34bd89eb51e6f36ed09.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "ab67743afbea29b938e0506f12611f81ac8670eb05a8cd8f81454e61757c49a8",
+      "derived_sha256": "d3b7a4b5d71435991b454bf3a5eeb75947f0786c7cc1ae1a7c2d4fc71cb3a3a3",
+      "frames": 297458,
+      "offset_frames": 43,
+      "sfz_volume_db": 25.935313,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+      "source_sha256": "fd9c329513ed9d54c36174bbe45add471a80ffad411c686428bbf0bbc0121438"
+    },
+    "marimba/e552cb56192a83b0ba97a0bc.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "71504148b54648b240d68708e80b4ecdc496fb8c0401305884215e4217fde8ac",
+      "derived_sha256": "810e1e00cc911a67ccaa04b319322a458b630070715f0f8052b7ca6cf926192a",
+      "frames": 252141,
+      "offset_frames": 59,
+      "sfz_volume_db": 27.614759,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+      "source_sha256": "e9c2d33b9f50f0689b349dc9aee20a5b621961cf8294abb5ac4ba5a4674bd7c2"
+    },
+    "marimba/ec1360e6eb3a0d37c7abe363.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "10c1379098b8eaf72d6ad0e3f40777c97d55034579a637ec6b0ae8eb3b22138d",
+      "derived_sha256": "73deb457433858560145d0ae3e1c5646c19f4091e26ef85ca807903c6c8312b9",
+      "frames": 372658,
+      "offset_frames": 2,
+      "sfz_volume_db": 14.443122,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav",
+      "source_sha256": "bfad3b0e57d04c31e6079aba11fb0a6c5c84627fd4bc46e4e0923663586c460c"
+    },
+    "marimba/f5834dbf9d4182f0519e3e02.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "4d3e6f0df03d334de5b95ef8517b012ce4592d77311bbcfac6b47ac2c6f2d5ce",
+      "derived_sha256": "78279f3cffd11a8a9ecc00d0f65cbdb1418a6738ec8e295c05b240e0d3bdf9b4",
+      "frames": 143352,
+      "offset_frames": 69,
+      "sfz_volume_db": 37.623671,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_soft_01.wav",
+      "source_sha256": "d3e23f018b091a60d91c3c93b38b605d02a9e26c7cf5830ffb866cfe84130cd0"
+    },
+    "marimba/fc002080e2c94157aed53e60.wav": {
+      "bit_depth": 24,
+      "decoded_pcm_after_offset_sha256": "7bfbf7aae5db885cef34f13ff1b81658aaec89b3332ec76fb17cc3119da1204f",
+      "derived_sha256": "da8900747ac8f01d59bcd768e0c5a2e2c12355e8a6e657f0974594d464b3e4d6",
+      "frames": 133313,
+      "offset_frames": 30,
+      "sfz_volume_db": 18.093528,
+      "source_relative_path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+      "source_sha256": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf"
+    },
+    "vibes_bowed/0f8f04dc062e194d5632df02.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "aae7c96a1b5a9eb1a2a20839654d5e30bfe64f403da72ca751eda29b22bccf64",
+      "derived_sha256": "b8ed4cb280407542c77141e7688fc8909eb145a151cd57d5a4975d47bd52127e",
+      "frames": 431316,
+      "offset_frames": 4470,
+      "sfz_volume_db": 14.323067,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_E5_rr1_Main.wav",
+      "source_sha256": "da6ea2e49db457b30e7a72e0361f7da67863ed3077977e73ff45ec09b2a91c65"
+    },
+    "vibes_bowed/1c3305f4fc8aa7014d5f5537.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "7579312f3029a9bef20dd018d22b0a2b8dc79d2a87c0bb4bb2b6d7743e7f6b91",
+      "derived_sha256": "628e4cbac8de8a7a8b911a2fc803c40617a60f4b64f169cdfd158b825dc85f89",
+      "frames": 696923,
+      "offset_frames": 30973,
+      "sfz_volume_db": 23.137105,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_G3_rr1_Main.wav",
+      "source_sha256": "4b566300ee58c75de89e97278607f710ba0a807622582118d9f2e451d8bf573c"
+    },
+    "vibes_bowed/3c7c64650ddbd9b295a59dc2.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "fc7044158dd417cd62fcbce3db48060ee8d1b31c7e30c31acb2c5f0947c29761",
+      "derived_sha256": "303c2894714f008d69d92e027948258b203a5dcf335d76a849e70b89f8a2e092",
+      "frames": 694864,
+      "offset_frames": 25041,
+      "sfz_volume_db": 21.280301,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_D4_rr1_Main.wav",
+      "source_sha256": "b5a6ab0a6c51b446832bc3686e27a62489f3169182ad4c872698912536d1ece6"
+    },
+    "vibes_bowed/5e7a3947db309528e419d393.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "b9d7203d7e5e442eb8ef9743cadf7334a5f18d47ac203b389bbf3b775a969caf",
+      "derived_sha256": "2c94f62badc95722ae4cc1fd1dcf4f58d1918b811fc94ece869b0845a82375e0",
+      "frames": 521530,
+      "offset_frames": 8139,
+      "sfz_volume_db": 26.997378,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_A2_rr1_Main.wav",
+      "source_sha256": "4c2a8cdbfaa4ee77c9f948cae7b764ce9b316a4eb24ea58f17c45072bf12264f"
+    },
+    "vibes_bowed/942ee92af90abc54f8514bb5.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "3427020dd3c4235862d335f1555f864e961b29452d61b7e782180981049eb866",
+      "derived_sha256": "4fded6b7da9090dfefdded9685d16768fa99244a6511ed1b4e6caa23b8a6e1f3",
+      "frames": 729234,
+      "offset_frames": 21297,
+      "sfz_volume_db": 18.542985,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_E3_rr1_Main.wav",
+      "source_sha256": "bd41a203f16bf090677d8cc3ec0778c0f8865ae965cb0e5fe37c0a08ece8e09f"
+    },
+    "vibes_bowed/d77fdc7c6699d09942289c6d.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "c379d1de8491f7a6ab766d0f420c21a076e5db2d61be2020877d701c704c4a5c",
+      "derived_sha256": "d59e160f4973d96ab2c3104ef1e11a0fa6f40875e5da8bae9d0ae91db259cbd2",
+      "frames": 661771,
+      "offset_frames": 15166,
+      "sfz_volume_db": 25.358496,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_A4_rr1_Main.wav",
+      "source_sha256": "78be0c9d01f464cb76a46a398b3ae7ed412e9ae3d573f76c99a6821a1a04279f"
+    },
+    "vibes_hard/0a229349ca744eb196a2f2d8.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "334f2ddb42dd6f493439abfec690aa0923a18e1c3d88b5dd5bf49f77a4027632",
+      "derived_sha256": "56b0292ba5f885971b968fc568cb5d9cd6e517063b079c65cdaa4a4b0db5520c",
+      "frames": 366700,
+      "offset_frames": 82,
+      "sfz_volume_db": 5.005945,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E5_v3_rr1_Main.wav",
+      "source_sha256": "4e9f3241020170f570b641410e317c7183bc5a567bfe91351711bbc7a21e79f5"
+    },
+    "vibes_hard/165ac71fda389340bcb4413e.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "b83300e2cc1eb150ab999d6747991b66c10eee81e80b4a61da4ae060b1101bed",
+      "derived_sha256": "4dbd484ea87f16391abdbf02c7c805900abd4740e9a13450f8903ae99fa17632",
+      "frames": 506019,
+      "offset_frames": 98,
+      "sfz_volume_db": 6.181621,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F4_v3_rr1_Main.wav",
+      "source_sha256": "b6bc7264f3cd0ed04487d4e9c6f7548d8a23f001f689ec5ec048d45c49e5941a"
+    },
+    "vibes_hard/1b31e54f28e1c6a65ac16411.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "84d1221a2386af980d6568bc1bde65ae37df46fd1e7eea71d8be5a85c8f33fe5",
+      "derived_sha256": "abc7843c21b1eb685367ea6e34792873fe8c82a499a7332808139596567316d8",
+      "frames": 734632,
+      "offset_frames": 115,
+      "sfz_volume_db": 18.367152,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_G3_v2_rr1_Main.wav",
+      "source_sha256": "b657be5f347c5d86f7daa6b350e039e088ddf958a14eb23f25fd1b64a183f396"
+    },
+    "vibes_hard/1fe1474ed1a7557bf7c27b23.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "ef16fb522b0abc9e804a240196cec3524fca1d73bc32763baf0be643dcc7aa6d",
+      "derived_sha256": "07ce9fc032488972596eaf1d3f04e5f3659fb80f508f4dc7ca8b4bca8a7c15bc",
+      "frames": 175275,
+      "offset_frames": 111,
+      "sfz_volume_db": 15.276129,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F2_v2_rr1_Main.wav",
+      "source_sha256": "5b58cb88a7989ec67428943473e5e9053b5f05507881b8ddee107867f557a28d"
+    },
+    "vibes_hard/3d65e979501c4c27ab049a2f.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "531db089174a2888fd44da19d95052c2bcf555cc31262979874bf099d35b6e17",
+      "derived_sha256": "92c1c996cf35b6fc850f410406c39341497e791bade22fb8ffd1ed31143c9eb4",
+      "frames": 168648,
+      "offset_frames": 100,
+      "sfz_volume_db": 6.83434,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F2_v3_rr1_Main.wav",
+      "source_sha256": "7bbacf51d62db2c76f56f4affd7a424e1184920c585df3726aa33c97ace76127"
+    },
+    "vibes_hard/4a10818785527eabe1bad28f.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "e562323f0dbb4ee591614daacb52a2832e221d87d47271826d0ddd564e959bd3",
+      "derived_sha256": "dd144c16a5e6fc9e4f8ad12cc2b8c4ac4b4937ba142889c8f3b177c6a4d5ef4b",
+      "frames": 476821,
+      "offset_frames": 111,
+      "sfz_volume_db": 4.208335,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A2_v3_rr1_Main.wav",
+      "source_sha256": "43e689cf8b096d8414fe0d1a7dbf1623ed80b30b26fd5bf5774b0b0db2777729"
+    },
+    "vibes_hard/5d679c4f6ef2c229ad444bf2.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "a198caf035ec4e75c9c04ba7eae0022523a39c43cfa64bea09785feb1e38baf5",
+      "derived_sha256": "0bec850abd6cd0d51697bb37f77bb7272705d1f32751a74a95f4554b088736b5",
+      "frames": 643768,
+      "offset_frames": 109,
+      "sfz_volume_db": 4.157508,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_D4_v3_rr1_Main.wav",
+      "source_sha256": "147cec54acf3a26fc985dcfb78d9593177369c9bd1a8cb3bc908f796616195e2"
+    },
+    "vibes_hard/64a0e44db0821ca90fd1f311.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "f6453297800ea99573c06fe3771982a39ea68245e7f3004072f125513546e222",
+      "derived_sha256": "1815dadd948f00d0df4cf3ab0a5b84584d8c6c5eb8bb322606797b3c4b825ddf",
+      "frames": 273639,
+      "offset_frames": 88,
+      "sfz_volume_db": 6.30105,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C5_v3_rr1_Main.wav",
+      "source_sha256": "2aa1bde8ca38dcfccb07641d7d8514f3df6e8f523287055f7fdc4b54d8224bdb"
+    },
+    "vibes_hard/65e3dd85527c09668fe808b4.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "ea0f221c065f55ca16c41cd0f626af5032087768aa71ae38feb6cad286954f79",
+      "derived_sha256": "1adf9307a9383420dc825a8f176008cbe76aa5bfa8645a812fd748c6c753fce4",
+      "frames": 629188,
+      "offset_frames": 118,
+      "sfz_volume_db": 9.723325,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E3_v3_rr1_Main.wav",
+      "source_sha256": "beb8a14c7e63fa22927c6566562f1eabd9eb42982bf344ea886e38fd50808e1c"
+    },
+    "vibes_hard/68bd5731be54533a57f65100.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "f810507b8a39d5592fc4cf63df583c4def5a8a7d52c126abbfe0f1cb3dfd027c",
+      "derived_sha256": "a3bbb42cde63fa3795e3eea9f3b1c9dbb108447e68cb5731ec9d928f0f1d18c9",
+      "frames": 546778,
+      "offset_frames": 114,
+      "sfz_volume_db": 6.850434,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C3_v3_rr1_Main.wav",
+      "source_sha256": "1e4c472f6630be1b0c4ff1e8a63ad61d2c1dc561bd764fedaf87e8e46bdd706d"
+    },
+    "vibes_hard/6e59b0137abcd030f61e9efa.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "94a14964ff757e86da88bf662a15031a5524eb9375ce860a262fd2b31bc3343f",
+      "derived_sha256": "fe7c4c67096e664b1eea5456ecf227ffc480895a29fb94f1ecfd50dc2ce72ece",
+      "frames": 426999,
+      "offset_frames": 105,
+      "sfz_volume_db": 18.131461,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F4_v2_rr1_Main.wav",
+      "source_sha256": "24e4a7a9d1e6dd221ab478fa57793e3575e3b5f666dc75a1ad5d58d05ac7f129"
+    },
+    "vibes_hard/77c823084472a99b4abd04c3.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "0205d3b9f61d8566dd7fc506609e420acbcd827e389e04616edb7587b3f52a63",
+      "derived_sha256": "689150d7dcc0ee4aaa1ac037445a6a9513eaa617924d3c5d53425fe226305ec7",
+      "frames": 326858,
+      "offset_frames": 80,
+      "sfz_volume_db": 12.716727,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E5_v2_rr1_Main.wav",
+      "source_sha256": "3d29acd09dc641572c56ceb96a6dfff3ad043a378ae11a096eaa2281676defab"
+    },
+    "vibes_hard/7b39c33c11ac563b0ab838a4.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "9eac9f704998b9564e8d998ac45e4b7d46df02dcd46b8d291173f948b30fe587",
+      "derived_sha256": "cf84ab5b050c34599ee77a5101e778ef939332e838f5cd9150975ed65eadb211",
+      "frames": 445294,
+      "offset_frames": 111,
+      "sfz_volume_db": 12.651582,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A2_v2_rr1_Main.wav",
+      "source_sha256": "bb888513871856e89b87d5db9c03be9763c3b524caeb36b6c2010613bec5bf2a"
+    },
+    "vibes_hard/7e6b7dfeb3cdd7bf9cf43be8.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "6d9f10733e7e07ab838f2df1962d2089d27122cc3b4c623778ae87524974aa46",
+      "derived_sha256": "263c0d0f422bc76ab04342a4477debed5bf3e2395a5d55ad8a9b87a7b9f0139e",
+      "frames": 577353,
+      "offset_frames": 115,
+      "sfz_volume_db": 14.935447,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_B3_v2_rr1_Main.wav",
+      "source_sha256": "8ae8f9a67ff3c5942bd796987ef96fbaaafadf4edfe5dc8734b8a1ab4e0ff7b4"
+    },
+    "vibes_hard/b3ab7cb83940e022342595c8.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "d4114b7618497663f9d008a21774a92e5ddd2f34766b43f9a92f6a6d79865062",
+      "derived_sha256": "0b2e36d692fe618661466c4fdf6a0c184ff6763247632fd5ea1d4ca83a767c4f",
+      "frames": 485260,
+      "offset_frames": 96,
+      "sfz_volume_db": 16.835732,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A4_v2_rr1_Main.wav",
+      "source_sha256": "9fa4d639ba513db9d02ae1d18c1258dc8ce391f37752a8fd096a99d6f8b7bb47"
+    },
+    "vibes_hard/c1024073619820ee10c22ab2.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "dc8bad7c76d2dc2e5a9e7c1f584aa9e5383cb4224fc5fe3526cbcc523cfaa7e1",
+      "derived_sha256": "7e42717d5899434049a5d47e87b4b1706e0d58013a15a403402592e87f8c0630",
+      "frames": 242699,
+      "offset_frames": 91,
+      "sfz_volume_db": 13.757376,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C5_v2_rr1_Main.wav",
+      "source_sha256": "774705f0da1e9c6299baa0343d1c12f82647f528f954096fdf9a75ba5694a2b1"
+    },
+    "vibes_hard/c6f2c19cbdf783fc3fb73e65.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "e2e389a0e1bb9ce3ee7b5d4769cd1f1fbf8bf2d40beb992ac441fdf679dafa00",
+      "derived_sha256": "78b310b31e9c4da80db906d4678e8ce4eb2b78bc6a03faacb856ae60d7f620ea",
+      "frames": 484758,
+      "offset_frames": 93,
+      "sfz_volume_db": 9.80413,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A4_v3_rr1_Main.wav",
+      "source_sha256": "651d8210d3f83596380481c46726bbf82bd07c24c5048a815aa5db218d094ae4"
+    },
+    "vibes_hard/cb632e646d9c7d7c675f5ff4.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "874614fc40b2eba4fc24ffdb517f3ad255d9caa04ca71de4671e47ff147a14c9",
+      "derived_sha256": "534698c046f1fee5090548c3bfc10309801eacf1e007c6c58555c80ab755bdb2",
+      "frames": 475871,
+      "offset_frames": 114,
+      "sfz_volume_db": 17.606842,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C3_v2_rr1_Main.wav",
+      "source_sha256": "26082761ea9b12fbe06d38bd4ea2826143958c29786948e50649e0478041b0fc"
+    },
+    "vibes_hard/d72d855eaa8f60c58279c0ba.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "eb3e80a40e44761f6a524c02811b04b7f6d24ca3eeda2195c18fd4bb9efd588d",
+      "derived_sha256": "de4e03409b52f8f6879eff8bbcd22ade0ff6636d82b527133ba0cd59181e7fed",
+      "frames": 607785,
+      "offset_frames": 115,
+      "sfz_volume_db": 11.749742,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_D4_v2_rr1_Main.wav",
+      "source_sha256": "a0ff7c922a24fde71a675c57c69c222d619feaa4c91c25bdf6830e0dc1108a74"
+    },
+    "vibes_hard/df95123a9446bbb41c992c18.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "cf37b935c975f57826f35cb8819242af3acf590b7f5f7f8d58efd9ce16b231fb",
+      "derived_sha256": "b30a03a20b43b4033d95a8dd8198928efd8d3ddfeba8f91bdb73b5ad11401f28",
+      "frames": 629513,
+      "offset_frames": 111,
+      "sfz_volume_db": 7.867626,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_B3_v3_rr1_Main.wav",
+      "source_sha256": "357065002fa8e4f1af51a4214ccff71e964393068f1229c7be20647d05e98dcd"
+    },
+    "vibes_hard/f87bd5e057632128fd1143ae.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "9b62455d580202d01ff765f27cbc0ac69c217411ecb5f9f6326a00e111f37498",
+      "derived_sha256": "7005c9bbbf3e13b45b4257eebadbd9c50a140cf58ab3a34fbec46a1e891014db",
+      "frames": 545082,
+      "offset_frames": 115,
+      "sfz_volume_db": 13.662226,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E3_v2_rr1_Main.wav",
+      "source_sha256": "c9d68a552bb9b9bc539f2e7b9083433dd5ae76a57cf838d586c2591b0711477e"
+    },
+    "vibes_hard/fc8abc69056a1b20cdded55f.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "cb4fd38b1eda7501c436c9fd8c65a5604cf8cef43c51b0afa3f308f2b3bdefb7",
+      "derived_sha256": "a84b82633280b45dc47781a8cca64ae4e0290e0655e5c220dcac047b59b1b350",
+      "frames": 743221,
+      "offset_frames": 110,
+      "sfz_volume_db": 10.651992,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_G3_v3_rr1_Main.wav",
+      "source_sha256": "c61be2354eb3f2b46de310ccb5c431cb8582436991c99e939ad98e14c3dba2b5"
+    },
+    "vibes_soft/037fcc9385fdc112998570df.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "a5524f162408480bfc8adea12e9de5b909c3c7ea6d28ade2a6632bf69395c97a",
+      "derived_sha256": "2d6bd69bb509f0532a65ce601a06765393b6af7a380f9d6baf46c0e8e0b6683b",
+      "frames": 629741,
+      "offset_frames": 134,
+      "sfz_volume_db": 20.889191,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v1_rr1_Main.wav",
+      "source_sha256": "9b479e4c84fb1caafba8c1c106a8922cea20bba81c37d65f93afae339626767f"
+    },
+    "vibes_soft/05d4755a530373905e55740c.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "309a1710df15418a90df1466e006476f89bf714f35ecc197a6aefcf363adcfe7",
+      "derived_sha256": "3abedee0c9123349055c8af07e38d97dd93bc8a308707b689cc13fdfb273e614",
+      "frames": 453616,
+      "offset_frames": 135,
+      "sfz_volume_db": 15.293248,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v1_rr2_Main.wav",
+      "source_sha256": "1dda9a4c3205c365345d66dcb68c8e09c0dca76a310b8fe8108e43c7e8c1cd0a"
+    },
+    "vibes_soft/0a27845fdac472b341874413.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "cffaef38270366bb59f5f4b98ce1930a36073ff51581224d130cf480a1d92023",
+      "derived_sha256": "e7eebc3ee701a435d45bf3a7c76c71db2390447e014b3c81d980bb237dedc7ca",
+      "frames": 666191,
+      "offset_frames": 119,
+      "sfz_volume_db": 2.890651,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v2_rr1_Main.wav",
+      "source_sha256": "268f0a703ca5e394533913bce3760e8c06661a5d72841601ade887ea72a00312"
+    },
+    "vibes_soft/0d68d8922aef38f735e42585.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "916883446375c3ff4768aaccebbf0bcdf2f671dad20e7156b041890b03f8a29d",
+      "derived_sha256": "d151b1d54cf17f2b569aaaf0bb5c784fec9b3bc4aadceee2372a6f604ec35cc5",
+      "frames": 392362,
+      "offset_frames": 113,
+      "sfz_volume_db": 3.401338,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v2_rr1_Main.wav",
+      "source_sha256": "14c3f7a2492f6a87aecd6463611bbbbfe2094383bfa267a2df67f94766e00df5"
+    },
+    "vibes_soft/0f6f718283fd1152ae124666.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "eac30b87b11fe613f0a693e03c64493063522784ed4fdc2d936a33c3c3ceb21b",
+      "derived_sha256": "12afdcee79ae13e6362e2f54276a3a2627d0d637c1b8d2d32c5faf6e738b6cb9",
+      "frames": 493335,
+      "offset_frames": 100,
+      "sfz_volume_db": 20.815002,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v1_rr1_Main.wav",
+      "source_sha256": "daedf613863d4de0a383d66b2db6ab9ffd8dc492d16ff7d735cf3b3107046a26"
+    },
+    "vibes_soft/2b83b09cbc66b410b9da4d8d.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "f38eb9758e1a01040491efa57fe588cb5a2ce1541bbbc71435fdd759685764f4",
+      "derived_sha256": "360d977b9b5dd318a2841d0c23ce3996ee444661c5adf89194c957048ead3206",
+      "frames": 506736,
+      "offset_frames": 120,
+      "sfz_volume_db": 6.427426,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+      "source_sha256": "76c2813ea1e87870dfbf3035360af46aee54214eda5e95b03bffb83f64a89b1c"
+    },
+    "vibes_soft/3b1794dfa0332edd953f0e4e.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "eaf082535bf9550f34d50c32c52e97982f4ad3f8d1fcd07c7fc21d46c86f7878",
+      "derived_sha256": "5cf3c0ebc075a5d7005fb3ce09fff8972a1e31ddc7a4efba956a6e937e876d9b",
+      "frames": 520313,
+      "offset_frames": 152,
+      "sfz_volume_db": 14.311331,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v1_rr2_Main.wav",
+      "source_sha256": "620a241017d0de0e6cb789c97d439401f25d659d08f753746690632e71de8f0b"
+    },
+    "vibes_soft/3d0dc3d3630aeb9629db488d.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "4d55cc9f58fa2a2b5c72f63a2be286361407b1245b021a16a3ab5a54ca3da0a2",
+      "derived_sha256": "4c3101cd363d9185c3273696ea52750f95b489e395b866847e1e217cceb9268a",
+      "frames": 374090,
+      "offset_frames": 90,
+      "sfz_volume_db": 4.531124,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+      "source_sha256": "7e854b01269cd206cd863025c5b61416bba90362fa965597a7b174851d07648e"
+    },
+    "vibes_soft/459e0c1d62d18a3857cbd7f2.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "bffacd97bbddec0870ba22f213ebbbb5b13b331ddf64be1d4203b1a9642eb0b0",
+      "derived_sha256": "1a9cec157e9ab11dc53777b5f5a958f74a98e07689f1db64568d7834faf37870",
+      "frames": 805149,
+      "offset_frames": 123,
+      "sfz_volume_db": 7.170789,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v2_rr1_Main.wav",
+      "source_sha256": "ecd350b0fec96ce465a185c44a9c3b2ee966d6b56784c27c17d42e9b5d887882"
+    },
+    "vibes_soft/4b727a709c8b9bb993b00f63.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "3203d11b2932d22aaaa4af66f7d8688ba41b79ef8f3a02614170a878e456af4a",
+      "derived_sha256": "0dd6d1acc7afce59ffb66ccc623c7bb84b2437eb993e510fad68faef328f70fa",
+      "frames": 656178,
+      "offset_frames": 117,
+      "sfz_volume_db": 2.605836,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v2_rr1_Main.wav",
+      "source_sha256": "aa5626038a653de08057e1dae8a7160b12f2ce26c85a525bc545b8d14843ce80"
+    },
+    "vibes_soft/51871c08194673fc4bdb2a36.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "e136da57d3f022426e90146ab3b0f2d2fff5efeb9d27384c3cff86d22b320576",
+      "derived_sha256": "48e942290a982768d7a0038e28a76a99cb666673518b29ebdc55de5e1491025f",
+      "frames": 366276,
+      "offset_frames": 0,
+      "sfz_volume_db": 29.510803,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav",
+      "source_sha256": "48e942290a982768d7a0038e28a76a99cb666673518b29ebdc55de5e1491025f"
+    },
+    "vibes_soft/527f1ebc443b90f0b02a5b6d.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "17c626bfbb1de96ad44d8c1aa7b37c0343fd1e7379c57d666ac69258c7cf88a0",
+      "derived_sha256": "b33bd4e3a6ffede086f2586f1c63a03b7af3f50360431aa3207775e7c5bf833e",
+      "frames": 254652,
+      "offset_frames": 90,
+      "sfz_volume_db": 28.59292,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v1_rr1_Main.wav",
+      "source_sha256": "d2a9412550115bfdc4e1087cad3cd6e9d8146c1f4a91bf47f60aa7936c5f5dbe"
+    },
+    "vibes_soft/5c4f9d91b5960899a3a1a59a.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "2d805fc4f614eac5fc35425b47b9bb61b89ec4fbe0f7c179f544feafb66064dd",
+      "derived_sha256": "ff94f39573be17fdde10d5d517a9b241cea7091bc86a5428ec46eeedff6a932c",
+      "frames": 160357,
+      "offset_frames": 115,
+      "sfz_volume_db": 22.966545,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav",
+      "source_sha256": "be995c1164dcbbcf83688d095864a4abd0feaa68b71d1d2e78c35f62461fc03b"
+    },
+    "vibes_soft/5fd85386e1c33615f5d5e7be.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "3db75c1296e01c42b8518cbd6d5a5e8342928a11e8e1faa64ce3ea553333a0c2",
+      "derived_sha256": "b6e23a94322107d0ab884d7c38e51be538eb45f613c6a24e980c2261151bed75",
+      "frames": 452908,
+      "offset_frames": 0,
+      "sfz_volume_db": 25.227232,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v1_rr1_Main.wav",
+      "source_sha256": "b6e23a94322107d0ab884d7c38e51be538eb45f613c6a24e980c2261151bed75"
+    },
+    "vibes_soft/7fd33355d646c03ff72be972.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "149c9e2f10fe6233258c4874d45e097e938dd67e944e06ae73fa616e961f94f0",
+      "derived_sha256": "cb58a4217cf78de06c5e91b72ced7eca3d80b3a32c9abbead31c06eaa80cd2bd",
+      "frames": 290352,
+      "offset_frames": 103,
+      "sfz_volume_db": 3.511844,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+      "source_sha256": "129c5661e386f3c08a4f777c108815f174d96e02f5fb4b4026a9437905327847"
+    },
+    "vibes_soft/83461ee5655520e749d43a9f.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "b6d62962dd5e2592d51cabbaafc2e8e011f5668b9bfe74e82681c018e49416c2",
+      "derived_sha256": "1fc518a36ad97f7f5d1c68af92f34398509ec8b4566c81cfc98dfab3fee943c7",
+      "frames": 597028,
+      "offset_frames": 106,
+      "sfz_volume_db": 5.145228,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+      "source_sha256": "fb507c5cb2f2023289fdf1384092f3c5e13f03a2b5b1c39f6792cc57aa77d58d"
+    },
+    "vibes_soft/a3bc7f444c7dc096ad7edbef.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "064f6591d992ab4af8c485fe5f700c7014d3aa63bc40134f2dd727dafda27c5e",
+      "derived_sha256": "4fb8b6e49ac6b47ac7df2e558d76a3d2866ff420f4a824f3565362b8eb836351",
+      "frames": 712756,
+      "offset_frames": 114,
+      "sfz_volume_db": 6.047827,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v2_rr1_Main.wav",
+      "source_sha256": "9d2466c4d3375f2eb24c57f17e15736052a5492d6c84b876c1d0a4997eea99a0"
+    },
+    "vibes_soft/a5b218973c9e533a0770cbe5.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "fe51274c697f0278d427609c560012ad03a94fbb86b8b0753d389e9b2bfe923f",
+      "derived_sha256": "a31e8902f0c0733254f4dbead9a840e2c6c300a7ed0e502d34e8a5aea53b2124",
+      "frames": 605025,
+      "offset_frames": 113,
+      "sfz_volume_db": 7.99551,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v2_rr1_Main.wav",
+      "source_sha256": "683d2b5a9ece5e5bcf421a9ae62d74e5004b40493e1b5893f125bb96fd52cb64"
+    },
+    "vibes_soft/b359c5eafad86196b3ab67d1.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "afc8fd197d22980c82f92c44af5cfd6d47321f379a38c728c44cf80eaf6283a7",
+      "derived_sha256": "be7e8b6f5ac5836e4e8b7c71a19bd9417f7c23b13cb16b95fc2f5f077775877e",
+      "frames": 243322,
+      "offset_frames": 90,
+      "sfz_volume_db": 31.08191,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v1_rr1_Main.wav",
+      "source_sha256": "df5cfcc72af80fac2191300d09922474c4ac25c5cbc43ff387953d607f7c1320"
+    },
+    "vibes_soft/bb9942d2c392f9b359fed409.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "343c35644750dcab7d22f2de2a5ef6932296f6d046d70d92cb58b0d4f66eacf7",
+      "derived_sha256": "3869232ac9439fd2163e75462ec62dde3d517e378f9d6121d8813cdb2ae47481",
+      "frames": 342061,
+      "offset_frames": 55,
+      "sfz_volume_db": 22.600575,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav",
+      "source_sha256": "95b7d6eeb71d77cce607c0c52b0a6dfd23d0eeedc2eb393fb9a6c5a5768f4aa5"
+    },
+    "vibes_soft/c240b870336285f4b53ce217.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "edde0a43f761b29faae60c5951bc8e1020d0b52d5257c0dadf471e7910008891",
+      "derived_sha256": "5ac552a37b2a6f3a29db7fb0c3559ace78f9d5568ea28bce907d6f1d96a58120",
+      "frames": 529271,
+      "offset_frames": 127,
+      "sfz_volume_db": 11.563195,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v2_rr1_Main.wav",
+      "source_sha256": "83950902ab4323f372bbf81b924fc05c6bd0ea42c9742db44464d562c20414bf"
+    },
+    "vibes_soft/eb8c2ca64d0f0006ab220f04.wav": {
+      "bit_depth": 16,
+      "decoded_pcm_after_offset_sha256": "ad5fa5e8f20878003554782797db57499c5cb977ac532b283e5cb3f0a39f0e7b",
+      "derived_sha256": "52916394b7d897623d653c90268fcdf976acc0f4bb950454ee839de1a263c1e9",
+      "frames": 462559,
+      "offset_frames": 93,
+      "sfz_volume_db": 24.016899,
+      "source_relative_path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v1_rr1_Main.wav",
+      "source_sha256": "7edfbd70f93781d2cbb17c2fc8befe474de9987c6353db2358af4e13a0269345"
+    }
+  },
+  "classification": "STAGED_CANDIDATE_NOT_NATIVE_APPROVED",
+  "copies": 0,
+  "hardlinks": 80,
+  "programs": {
+    "marimba": {
+      "instrument_id": "vcsl_marimba",
+      "pitch_max": 97,
+      "pitch_min": 41,
+      "program": "marimba",
+      "region_count": 30,
+      "root_midi": [
+        41,
+        48,
+        55,
+        59,
+        65,
+        72,
+        79,
+        83,
+        89,
+        96
+      ],
+      "samples_sha256_verified": true,
+      "sfz_file_matches": true,
+      "source_attack_seconds": 0.004,
+      "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+      "source_release_seconds": 15.0,
+      "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+      "source_sfz": "Idiophones/Struck Idiophones/Marimba.sfz",
+      "source_sfz_sha256": "c9dff58a4f8c07a07244724b722b6b1d49c55555155b017d571f38e9b8e0e1d9",
+      "views": [
+        "soft",
+        "med",
+        "loud"
+      ]
+    },
+    "vibes_bowed": {
+      "instrument_id": "vcsl_vibes_bowed",
+      "pitch_max": 89,
+      "pitch_min": 57,
+      "program": "vibes_bowed",
+      "region_count": 6,
+      "root_midi": [
+        57,
+        64,
+        67,
+        74,
+        81,
+        88
+      ],
+      "samples_sha256_verified": true,
+      "sfz_file_matches": true,
+      "source_attack_seconds": 0.004,
+      "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+      "source_release_seconds": 5.0,
+      "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+      "source_sfz": "Idiophones/Struck Idiophones/Vibraphone - Bowed.sfz",
+      "source_sfz_sha256": "f91fe8255aa301c522b08e5a79b35c2f01b285c7cb52e6696bfdfa1068494b5f",
+      "views": [
+        "bowed"
+      ]
+    },
+    "vibes_hard": {
+      "instrument_id": "vcsl_vibes_hard",
+      "pitch_max": 89,
+      "pitch_min": 53,
+      "program": "vibes_hard",
+      "region_count": 22,
+      "root_midi": [
+        53,
+        57,
+        60,
+        64,
+        67,
+        71,
+        74,
+        77,
+        81,
+        84,
+        88
+      ],
+      "samples_sha256_verified": true,
+      "sfz_file_matches": true,
+      "source_attack_seconds": 0.004,
+      "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+      "source_release_seconds": 15.0,
+      "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+      "source_sfz": "Idiophones/Struck Idiophones/Vibraphone - Hard Mallets.sfz",
+      "source_sfz_sha256": "6177e1565c609d0bf0f834e50242f4f22a79a7e81ae5d7eb9c9583208c8831ed",
+      "views": [
+        "low",
+        "high"
+      ]
+    },
+    "vibes_soft": {
+      "instrument_id": "vcsl_vibes_soft",
+      "pitch_max": 89,
+      "pitch_min": 53,
+      "program": "vibes_soft",
+      "region_count": 22,
+      "root_midi": [
+        53,
+        57,
+        60,
+        64,
+        67,
+        71,
+        74,
+        77,
+        81,
+        84,
+        88
+      ],
+      "samples_sha256_verified": true,
+      "sfz_file_matches": true,
+      "source_attack_seconds": 0.004,
+      "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+      "source_release_seconds": 15.0,
+      "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+      "source_sfz": "Idiophones/Struck Idiophones/Vibraphone - Soft Mallets.sfz",
+      "source_sfz_sha256": "ad59be6d1ded8af0e95b8916445d82cace9aa183af5049630d3f6cd83bb0aac6",
+      "views": [
+        "low",
+        "high"
+      ]
+    }
+  },
+  "schema": "music.m3270-vcsl-mallet-staged/1",
+  "source_lock_sha256": "acfa9633f0d36017767b3c03701670fae07346b50823a4bbb92375e7ad036eb2",
+  "source_release_policy": "One-shot recorded decay, 200ms native tail; not exact SFZ 5s/15s release",
+  "source_revision": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+  "source_volume_policy": "SFZ region volume preserved in report, not applied in native synthetic RMS-normalized pilot",
+  "velocity_policy": "Marimba linear two-way crossfade approximation; discrete vibraphone source zones",
+  "views": {
+    "marimba_loud": {
+      "provenance_sha256": "ebba1eac7e87233b17a55527f07b9ce4b17b2bf7f8b22dfaa220e4415a8707c2",
+      "sample_count": 10,
+      "zones_sha256": "b75e9960e23f60c53cc8516c5fea18de305efea65c3c102ab276e796adbcb677"
+    },
+    "marimba_med": {
+      "provenance_sha256": "53a9e99c2195c84ad36850722eebcc0736c48cbd6e07cb8d8d93b389d5fdaf36",
+      "sample_count": 10,
+      "zones_sha256": "9322f527eb12695265931a22eba04caa8f6d27f58ec62f57374bd582e4489c28"
+    },
+    "marimba_soft": {
+      "provenance_sha256": "839ed542e7589dad0827374af55e76aab37530122a850565fd83d91e6f944ddd",
+      "sample_count": 10,
+      "zones_sha256": "35bc598aa37cfbf8edecb4409977c13530808fec49e654dea2515db9dd49b3c5"
+    },
+    "vibes_bowed_bowed": {
+      "provenance_sha256": "914f316247166a795c4a5039d81a9d8eff12176384d971af0bd97868bd800d46",
+      "sample_count": 6,
+      "zones_sha256": "13ff842be9975fd389b1cbbd839c04e9283a187ebc62a5feeb7b9eda7c2f3675"
+    },
+    "vibes_hard_high": {
+      "provenance_sha256": "d81f65160b2c728a1e039ad688abacfbb8b528b2aa66cd5acc4c825c53c4df9d",
+      "sample_count": 11,
+      "zones_sha256": "e3386f1b3cc48c7654bff390b92ec221bb71721df489da4773c6e14c30ecb232"
+    },
+    "vibes_hard_low": {
+      "provenance_sha256": "2ab31ad1f8a20354d59ed32be218a68c7de6cca77d512a8328b147669b8ecdca",
+      "sample_count": 11,
+      "zones_sha256": "4b16091e4654cc56b788f7bd2320383f461dbb326548a2de00173428ac10f2fb"
+    },
+    "vibes_soft_high": {
+      "provenance_sha256": "c4d9424c63844c95435ad65621bc3b0a9586b52fd672adc11fb3646b6f031dc0",
+      "sample_count": 11,
+      "zones_sha256": "e10a5e45e77808e134f29e431e662bbeb5a534bbfb44a24b0e8723d1eba9a9a0"
+    },
+    "vibes_soft_low": {
+      "provenance_sha256": "61744ea9f09ca6a3c1dc01e1aaf11e83709e055031591b3daa3163262ab2fd71",
+      "sample_count": 11,
+      "zones_sha256": "164eabfc59911a9519122473e16a7decb360a9869407ad8adb3bd3b1cdf98d6f"
+    }
+  }
+}

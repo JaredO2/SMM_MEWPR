@@ -1,0 +1,51 @@
+A5 — OUTPUT DELIVERY
+
+Purpose
+    Copy accepted completed results into a concise user-facing folder without
+    running inference, altering audio, or modifying swap checkpoints.
+
+Run from project root in WSL (Python 3.8 or newer):
+    py="$HOME/.venvs/polyphony-mer/bin/python"
+    fix="$PWD/outputs/projectile_coverage_fix"
+    "$py" scripts/export_outputs.py "$fix/delivery_a5" \
+      --original "$fix/input/Cymatics Gems Vol 7 - Projectile - 142 BPM F# Min.wav" \
+      --source "$fix/swaps_a32" handpan marimba_t3 vibes_soft lately_bass \
+      --source "$fix/piano_release_500" meta_piano
+
+The output must not already exist. Repeat --source to select compatible historical
+runs of the same original composition, selected source, performance and MER models.
+When no instrument IDs follow a run path, all its instrument results are selected.
+Failed, rejected or missing attempts are listed as excluded, not counted as success.
+For all-failed selections no delivery is created; inspect the source summaries.
+
+Default output
+    audio/original__DEAM_V..._A...__EmoMusic_V..._A....wav (original format retained)
+    audio/<instrument>/transformed_mix__DEAM_V..._A...__EmoMusic_V..._A....wav
+    audio/<instrument>/replacement_stem.wav
+    visualizations/ (six SVG plots per instrument and visualization.json)
+    scores.csv
+    matched_scores.csv
+    export_manifest.json
+
+Filename scores are normalized full-output classifier means, independently labeled,
+rounded to five decimals; the original and transformed mix scores do not describe
+the isolated stem. Both modes retain original, transformed, and delta values in CSV.
+Solo exports share one audio file for transformed mix and replacement stem. Exported
+audio is byte-for-byte: no normalization, clipping, resampling or trimming.
+Above-full-scale audio is flagged, not modified. The original master is verified
+against its composition SHA-256. Audio files and requested diagnostics are verified
+against completed attempt fingerprints. Plot generation reuses A4 score validation.
+
+Optional --diagnostics copies fingerprint-verified JSON, CSV, TSV, TXT and LOG reports
+including result and run manifests. It does not duplicate native audio, soundbank
+samples or full execution checkpoints. Retain the original source run directories
+and input data for research resumption. Export is not a replacement for checkpoints.
+
+Export stages into a temporary sibling directory and publishes after checks pass.
+Do not run two exports targeting the same output directory simultaneously.
+
+Parallelism decision
+    Keep the validated MER single-library-thread guard and sequential execution for
+    now. A6 should benchmark bounded native workers independently of the single MER
+    worker and GPU recognition worker. Start with two native workers; do not infer
+    speedup from hardware thread count. No runtime concurrency changes in A5.

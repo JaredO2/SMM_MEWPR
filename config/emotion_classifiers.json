@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "classifiers": [
+    {
+      "id": "essentia_deam",
+      "enabled": true,
+      "weight": 1.0
+    },
+    {
+      "id": "essentia_emomusic_vggish",
+      "enabled": true,
+      "weight": 1.0
+    }
+  ],
+  "ensemble": {
+    "method": "weighted_mean"
+  }
+}

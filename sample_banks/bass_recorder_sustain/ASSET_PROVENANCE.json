@@ -1,0 +1,90 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "bass_recorder_sustain",
+  "preset_id": "fixed-bass_recorder_sustain",
+  "zones_sha256": "79b29a003412e584e281aa3d4942b74d822a1abf7f808d98d9d5a95d5d87d437",
+  "samples": [
+    {
+      "sample_relative_path": "samples/f36eb0ce9617816b_BassRecorder_Sus_F#2_rr1_Main.wav",
+      "bank_wav_sha256": "f36eb0ce9617816beb37b0c7dc77ca790f8b7829bc61342d9c3904fe29a47b21",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#2_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/67b38d3d6654a1b3_BassRecorder_Sus_G#2_rr1_Main.wav",
+      "bank_wav_sha256": "67b38d3d6654a1b3f92aa82d54f126d1a45ac52f8ddc6a4fe56ff038a8b1f40f",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#2_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/885836e9a0d137df_BassRecorder_Sus_A#2_rr1_Main.wav",
+      "bank_wav_sha256": "885836e9a0d137dffec9a2433248d8f122e4a179428b29fee5c5271cc95ac1e4",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#2_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/688091d0e49e972a_BassRecorder_Sus_C3_rr1_Main.wav",
+      "bank_wav_sha256": "688091d0e49e972ae0462c81aa89035c34c448f40c445cdef0ca0551a8bf8cf2",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/ebe2e0c4819b8081_BassRecorder_Sus_D3_rr1_Main.wav",
+      "bank_wav_sha256": "ebe2e0c4819b808137b1634d2f70888ed06a8dfc3791a5aaa656c3c754626f3c",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/28bbe7d292691cbd_BassRecorder_Sus_E3_rr1_Main.wav",
+      "bank_wav_sha256": "28bbe7d292691cbd92c505c52f9d052ef4065a0449a4efec97e020492ebc64b8",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/48f81c43496afbfd_BassRecorder_Sus_F#3_rr1_Main.wav",
+      "bank_wav_sha256": "48f81c43496afbfdff999ede2e72213657341d807ecd568530a2b485cdce8f52",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/b4342c20c09535ab_BassRecorder_Sus_G#3_rr1_Main.wav",
+      "bank_wav_sha256": "b4342c20c09535ab3ca511e0decf685d6c4582b2914b6899eb3ae8695aba282d",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/5347791817026afb_BassRecorder_Sus_A#3_rr1_Main.wav",
+      "bank_wav_sha256": "5347791817026afbd2649b01e1b4f1edf0c8323dc20c708730ab34ed2b50fb69",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#3_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/9520d45e7f7d0089_BassRecorder_Sus_C4_rr1_Main.wav",
+      "bank_wav_sha256": "9520d45e7f7d0089caee00bdb5c653a85610ddc338ee381e805726cbdbe2b44a",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C4_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/cfec9f0288eacb2b_BassRecorder_Sus_D4_rr1_Main.wav",
+      "bank_wav_sha256": "cfec9f0288eacb2b3b2eeeb633482f25cef1f990a01e5ad29782dc9359136207",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D4_rr1_Main.wav"
+    },
+    {
+      "sample_relative_path": "samples/1dc7098a36c73822_BassRecorder_Sus_E4_rr1_Main.wav",
+      "bank_wav_sha256": "1dc7098a36c7382215eb9e17953081e4e34cb6707c0b1b2f1c75bb478ac066eb",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E4_rr1_Main.wav"
+    }
+  ],
+  "source_sfz_sha256": "e849ef15e8c0e555285108a7f6bb723089a04150ded28046b19401efa338d988",
+  "source_sfz": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder - Sustain.sfz",
+  "source_sample_sha256": {
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#2_rr1_Main.wav": "f36eb0ce9617816beb37b0c7dc77ca790f8b7829bc61342d9c3904fe29a47b21",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#2_rr1_Main.wav": "67b38d3d6654a1b3f92aa82d54f126d1a45ac52f8ddc6a4fe56ff038a8b1f40f",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#2_rr1_Main.wav": "885836e9a0d137dffec9a2433248d8f122e4a179428b29fee5c5271cc95ac1e4",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C3_rr1_Main.wav": "688091d0e49e972ae0462c81aa89035c34c448f40c445cdef0ca0551a8bf8cf2",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D3_rr1_Main.wav": "ebe2e0c4819b808137b1634d2f70888ed06a8dfc3791a5aaa656c3c754626f3c",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E3_rr1_Main.wav": "28bbe7d292691cbd92c505c52f9d052ef4065a0449a4efec97e020492ebc64b8",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#3_rr1_Main.wav": "48f81c43496afbfdff999ede2e72213657341d807ecd568530a2b485cdce8f52",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#3_rr1_Main.wav": "b4342c20c09535ab3ca511e0decf685d6c4582b2914b6899eb3ae8695aba282d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#3_rr1_Main.wav": "5347791817026afbd2649b01e1b4f1edf0c8323dc20c708730ab34ed2b50fb69",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C4_rr1_Main.wav": "9520d45e7f7d0089caee00bdb5c653a85610ddc338ee381e805726cbdbe2b44a",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D4_rr1_Main.wav": "cfec9f0288eacb2b3b2eeeb633482f25cef1f990a01e5ad29782dc9359136207",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E4_rr1_Main.wav": "1dc7098a36c7382215eb9e17953081e4e34cb6707c0b1b2f1c75bb478ac066eb"
+  },
+  "max_sample_shift_semitones": 2,
+  "mapping_policy": "center",
+  "release_ms": 600,
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "not_performed",
+  "sfz_envelope_equivalent": false
+}

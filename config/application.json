@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "audio": {"sample_rate": 44100, "decode_timeout_seconds": 600},
+  "emotion": {
+    "python": "~/.venvs/polyphony-mer/bin/python",
+    "models": "models/mer",
+    "classifiers": ["essentia_deam", "essentia_emomusic_vggish"],
+    "ensemble": "none",
+    "timeout_seconds": 600,
+    "memory_mb": 4096,
+    "threads": 1
+  }
+}

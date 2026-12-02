@@ -1,0 +1,179 @@
+{
+  "schema": "music.sample-bank/1",
+  "instrument_id": "tenor_sax_nonvibrato",
+  "preset_id": "fixed-tenor_sax_nonvibrato",
+  "zones_sha256": "fe34d55aa4f21369f75f2d2f6688e2f74b991350df35589e0d497a79e8097b2a",
+  "samples": [
+    {
+      "sample_relative_path": "samples/65082f5260afeea5_BrettTenor_NV_Main_G#1_vl2_rr1.wav",
+      "bank_wav_sha256": "65082f5260afeea5f28b7a66ed7d7076d9ea09927e5775c9bc530752f847bd10",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/b50739153f4c3335_BrettTenor_NV_Main_A#1_vl2_rr1.wav",
+      "bank_wav_sha256": "b50739153f4c33357ee6aaed7e151a9c6e4d675e7755627305190e4711a3fa30",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/09ab83ec9ddccc53_BrettTenor_NV_Main_C2_vl2_rr1.wav",
+      "bank_wav_sha256": "09ab83ec9ddccc53dfbcc2fe938eacf35c1f5e6a2add063a24808f294cee40ba",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/06e4b9b0842b3f27_BrettTenor_NV_Main_D2_vl2_rr1.wav",
+      "bank_wav_sha256": "06e4b9b0842b3f274459e03b0d53a0f32795ec7999c20c6630581c554af3834d",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/b2eaabe51741561e_BrettTenor_NV_Main_E2_vl2_rr1.wav",
+      "bank_wav_sha256": "b2eaabe51741561e10d998e55cdc202546d33f394d9a35e5ba3e5ea397b2a12e",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/7dcce4c031298003_BrettTenor_NV_Main_F#2_vl2_rr1.wav",
+      "bank_wav_sha256": "7dcce4c0312980039c0fc8e58598989759b7448eac0daa8ab245c4706b11e0d5",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/c40b27a266b85478_BrettTenor_NV_Main_G#2_vl2_rr1.wav",
+      "bank_wav_sha256": "c40b27a266b8547893834ef79f97ee05c4d78cd198d6d91b27aad7b556f68fda",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/be09161fe8f06650_BrettTenor_NV_Main_A#2_vl2_rr1.wav",
+      "bank_wav_sha256": "be09161fe8f06650fb3d40e33a1d39e7537d6d5b6acbff3c976b0a5d52e56ad3",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/4afeef41e7f3a5df_BrettTenor_NV_Main_C3_vl2_rr1.wav",
+      "bank_wav_sha256": "4afeef41e7f3a5df8c47a3f31389b5948837fe8b21c9e3e9e135829e44050677",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/6324a58060534001_BrettTenor_NV_Main_D3_vl2_rr1.wav",
+      "bank_wav_sha256": "6324a58060534001081a33b54d6c2dfb290dee31ae82639f8514cdacf83eadee",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/3c6553a90fe366f6_BrettTenor_NV_Main_E3_vl2_rr1.wav",
+      "bank_wav_sha256": "3c6553a90fe366f6668488ee228a706d765de1e309e1e8f7d2fc1fa536368745",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ccd189ac565b1eba_BrettTenor_NV_Main_F#3_vl2_rr1.wav",
+      "bank_wav_sha256": "ccd189ac565b1eba4dfa86c3768796ee5396ae42eece9148bd9e1a91ffd8b79e",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ee93e3985c09f84e_BrettTenor_NV_Main_G#3_vl2_rr1.wav",
+      "bank_wav_sha256": "ee93e3985c09f84e28dcababc2aadd5daba7568062aac841a9235ddbdd7f6ae7",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/f95ba7ddcf84ca07_BrettTenor_NV_Main_A#3_vl2_rr1.wav",
+      "bank_wav_sha256": "f95ba7ddcf84ca07aa4f458e00e999486fbf5489b5f87a8a0d538af4ae6a522d",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/f2eebd4fc0faecae_BrettTenor_NV_Main_C4_vl2_rr1.wav",
+      "bank_wav_sha256": "f2eebd4fc0faecae312bd886c9830b268b134842e927f5a5c79ccc2ed24ed597",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ff1e28ceb67f160f_BrettTenor_NV_Main_D4_vl2_rr1.wav",
+      "bank_wav_sha256": "ff1e28ceb67f160ff19f18a67c2e68029194a74bb3f6823c98502b6f66f6fbea",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/603dac9396462523_BrettTenor_NV_Main_E4_vl2_rr1.wav",
+      "bank_wav_sha256": "603dac939646252362e52323fa8c7899f0a73d7b4b39fce379d7b9bd7e188856",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/699922b8bb7eb109_BrettTenor_NV_Main_F#4_vl2_rr1.wav",
+      "bank_wav_sha256": "699922b8bb7eb109e51c8fbf6a333eb29c09a7a8e836416030130ac0de47d5d4",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ee3fc8d1e8e8e659_BrettTenor_NV_Main_G#4_vl2_rr1.wav",
+      "bank_wav_sha256": "ee3fc8d1e8e8e6592c4aa9fd296ea300eeff10e596018419e3f7d2933cdc3828",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/7fbb710debcd2e22_BrettTenor_NV_Main_A#4_vl2_rr1.wav",
+      "bank_wav_sha256": "7fbb710debcd2e22d68f54c3a6a78269a5b05ec601497f2eb5aecc2545ba6764",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/4445fec0d7a63932_BrettTenor_NV_Main_C5_vl2_rr1.wav",
+      "bank_wav_sha256": "4445fec0d7a63932c015dcdae5c04430140eb79d91b5edc9cea4bf35985bc565",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/ebc4c7f5ad3ab71e_BrettTenor_NV_Main_D5_vl2_rr1.wav",
+      "bank_wav_sha256": "ebc4c7f5ad3ab71ea6e5fa9d0934f46d005ae4f69a1a20cbd19f03a87a73e5ea",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl2_rr1.wav"
+    },
+    {
+      "sample_relative_path": "samples/d37747180f677dec_BrettTenor_NV_Main_E5_vl2_rr1.wav",
+      "bank_wav_sha256": "d37747180f677dec64167c472d6e5c1f7f87074e83f28317e4f66a7c482c521f",
+      "source_relative_path": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl2_rr1.wav"
+    }
+  ],
+  "source_sfz_sha256": "c300ebf9c2fe84d9bb88cedf0fb9b10c044d1ae3310936fac4bda0703fd2be1b",
+  "source_sfz": "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone - Non-Vibrato.sfz",
+  "source_sample_sha256": {
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl2_rr1.wav": "65082f5260afeea5f28b7a66ed7d7076d9ea09927e5775c9bc530752f847bd10",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl3_rr1.wav": "03f23ea18c90dba053273de913288f894396a0898028159d054173854cdafa14",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl2_rr1.wav": "b50739153f4c33357ee6aaed7e151a9c6e4d675e7755627305190e4711a3fa30",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl3_rr1.wav": "73fb1c6f0db86870d7f2ca9a3d3eab326b19cefaf412c50e5ad7447a96f37123",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl2_rr1.wav": "09ab83ec9ddccc53dfbcc2fe938eacf35c1f5e6a2add063a24808f294cee40ba",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl3_rr1.wav": "e4f9a951de691c5c7c4e1c54c9f3fd44e704c14a553a510b8422e7718b1cc1ab",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl2_rr1.wav": "06e4b9b0842b3f274459e03b0d53a0f32795ec7999c20c6630581c554af3834d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl3_rr1.wav": "d7cf24c3551019db92aaa4c6fa68a90bcca9bd3c3311edec0ebfb8f201005d2e",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl2_rr1.wav": "b2eaabe51741561e10d998e55cdc202546d33f394d9a35e5ba3e5ea397b2a12e",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl3_rr1.wav": "13fd4a394879d5425feea5bfd5c2f59bf925b61c9c15e85f36285514b9fd0b1d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl2_rr1.wav": "7dcce4c0312980039c0fc8e58598989759b7448eac0daa8ab245c4706b11e0d5",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl3_rr1.wav": "ee7f86be7f031abb547439b004f04752844f1afd1abec3b50ba552e3f015e6ac",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl2_rr1.wav": "c40b27a266b8547893834ef79f97ee05c4d78cd198d6d91b27aad7b556f68fda",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl3_rr1.wav": "8d1307c45fe03229b6dbc3379513440b27a5bd68de9eb1bbd04e189dd8b61222",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl2_rr1.wav": "be09161fe8f06650fb3d40e33a1d39e7537d6d5b6acbff3c976b0a5d52e56ad3",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl3_rr1.wav": "c48d46d010fdfbf88ce178e232d02f1d82d9b066e97f55f741b9d7453ffc2550",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl2_rr1.wav": "4afeef41e7f3a5df8c47a3f31389b5948837fe8b21c9e3e9e135829e44050677",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl3_rr1.wav": "17f42eaba3aba3e2e6d66b62e4ba5e8120d1760fd1a7e835829fe84f74385106",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl2_rr1.wav": "6324a58060534001081a33b54d6c2dfb290dee31ae82639f8514cdacf83eadee",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav": "cc07e85cf6a1768ff66478e07a060eb50be1432d7f12c0ad29c2d605774370b2",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl2_rr1.wav": "3c6553a90fe366f6668488ee228a706d765de1e309e1e8f7d2fc1fa536368745",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl3_rr1.wav": "5113fc46b7cb89aa7b6d94dc1f5262b82b128e803e2959cdd922b421b27dba73",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl2_rr1.wav": "ccd189ac565b1eba4dfa86c3768796ee5396ae42eece9148bd9e1a91ffd8b79e",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl3_rr1.wav": "f98cd9a5df4d69a1da5710b27d4ceb437074ab67ad747f4238fb4e799f606731",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl2_rr1.wav": "ee93e3985c09f84e28dcababc2aadd5daba7568062aac841a9235ddbdd7f6ae7",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl3_rr1.wav": "64ca1e942b997a48d59d015b910f8f1aa5d4dec139ca45b3cdb4f7bdacacf1e2",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl2_rr1.wav": "f95ba7ddcf84ca07aa4f458e00e999486fbf5489b5f87a8a0d538af4ae6a522d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl3_rr1.wav": "775c669306f99d27be9920c679bad89224fafcd1f3807bd1f72fcbdc6dafec62",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl2_rr1.wav": "f2eebd4fc0faecae312bd886c9830b268b134842e927f5a5c79ccc2ed24ed597",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl3_rr1.wav": "039dff9fa11e807ff5c3ceba33aae3416fa89c7ed2af64dbff4e657f67b28217",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl2_rr1.wav": "ff1e28ceb67f160ff19f18a67c2e68029194a74bb3f6823c98502b6f66f6fbea",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl3_rr1.wav": "265259cc39249a364c36ce799673f81cd0861b26ba7dfcfb07825818055b8bbd",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl2_rr1.wav": "603dac939646252362e52323fa8c7899f0a73d7b4b39fce379d7b9bd7e188856",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl3_rr1.wav": "bdf15124f79e7d251c740d97f55b7fcf96005a5fe56d626a8a3b8e91f734d62d",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl2_rr1.wav": "699922b8bb7eb109e51c8fbf6a333eb29c09a7a8e836416030130ac0de47d5d4",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl3_rr1.wav": "21ccaf8dc8894bec724289182a1a77f5dc54a53fbcdd3d45938028795d7e6cff",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl2_rr1.wav": "ee3fc8d1e8e8e6592c4aa9fd296ea300eeff10e596018419e3f7d2933cdc3828",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl3_rr1.wav": "4287a90482a207ed5f4f99afcc16273207b5e86bf84bf031d96c8ebc08cfd696",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl2_rr1.wav": "7fbb710debcd2e22d68f54c3a6a78269a5b05ec601497f2eb5aecc2545ba6764",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl3_rr1.wav": "e9208313762ac956fe8c25fc13113766685b5e5693babce717268009aa269a12",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl2_rr1.wav": "4445fec0d7a63932c015dcdae5c04430140eb79d91b5edc9cea4bf35985bc565",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl3_rr1.wav": "0e0b46853ed63a4e4da294a2a5ac5c26869d63178f02a5a139097f890b0c34c5",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl2_rr1.wav": "ebc4c7f5ad3ab71ea6e5fa9d0934f46d005ae4f69a1a20cbd19f03a87a73e5ea",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl3_rr1.wav": "fe40f5f565f7eb854d76f6f2772c0883930cc6f5d818c71710f1d9242d9824fd",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl2_rr1.wav": "d37747180f677dec64167c472d6e5c1f7f87074e83f28317e4f66a7c482c521f",
+    "instrument_incoming/public/unpacked/VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl3_rr1.wav": "418b60123688a88c1a8d2bb0249ed08e527c11fa38538e34b21a5aaf6989b94c"
+  },
+  "max_sample_shift_semitones": 2,
+  "mapping_policy": "center",
+  "release_ms": 600,
+  "source_declared_license": "CC0-1.0",
+  "historical_audio_hash_comparison": "not_performed",
+  "sfz_envelope_equivalent": false
+}
